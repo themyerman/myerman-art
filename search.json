@@ -1872,15 +1872,13 @@
       "12×16",
       "18×24",
       "9×12",
-      "MMIW",
       "missing",
       "murdered",
       "political",
       "protest",
       "red",
-      "red hand",
       "resistance",
-      "women"
+      "warrior"
     ],
     "date": "2026-04-02"
   },
@@ -3075,5 +3073,23 @@
       "nation"
     ],
     "date": "2026-05-15"
+  },
+  {
+    "slug": "fuck-ice",
+    "title": "Fuck ICE",
+    "tags": [
+      "12×12",
+      "15×15",
+      "18×18",
+      "24×24",
+      "political",
+      "resistance",
+      "protest",
+      "immigration",
+      "dark",
+      "figure",
+      "warrior"
+    ],
+    "date": "2026-01-01"
   }
 ]
