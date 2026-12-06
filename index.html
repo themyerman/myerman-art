@@ -47,121 +47,75 @@
   <main>
 
     <!-- ══════════════════════════
-         GALLERY CAROUSEL
+         PRINT SHOWCASE
     ══════════════════════════════ -->
-    <section class="gallery-carousel" aria-label="Featured prints">
-      <div class="carousel-track" id="carousel-track"></div>
-      <button class="carousel-btn carousel-prev" id="carousel-prev" aria-label="Previous print">&#8592;</button>
-      <button class="carousel-btn carousel-next" id="carousel-next" aria-label="Next print">&#8594;</button>
-      <div class="carousel-dots" id="carousel-dots"></div>
+    <section class="print-showcase" aria-label="Print showcase">
+      <div class="container">
+        <div class="showcase-tabs" role="tablist">
+          <button class="showcase-tab active" data-tab="newest" role="tab" aria-selected="true">New</button>
+          <button class="showcase-tab" data-tab="featured" role="tab" aria-selected="false">Featured</button>
+          <button class="showcase-tab" data-tab="best-seller" role="tab" aria-selected="false">Best Sellers</button>
+        </div>
+        <div class="showcase-grid" id="showcase-grid"></div>
+        <p class="showcase-see-all"><a href="/prints/" id="showcase-see-all-link">See all prints &rarr;</a></p>
+      </div>
     </section>
 
     <script>
       (function () {
-        var pieces = [
-          { slug: 'toucans-counsel',           title: "The Toucan’s Counsel" },
-          { slug: 'war-captain',               title: 'War Captain' },
-          { slug: 'braided-up',                title: 'Braided Up' },
-          { slug: 'tipi-raising',              title: 'Tipi Raising' },
-          { slug: 'god-gave-us-this-land',     title: 'God Gave Us This Land' },
-          { slug: 'wampum-warrior',            title: 'Wampum Warrior' },
-          { slug: 'wampum-bracelet',           title: 'Wampum Bracelet' },
-          { slug: 'borealis',                  title: 'Borealis' },
-          { slug: 'blood-crow',                title: 'Blood Crow' },
-          { slug: 'american-horse',            title: 'American Horse' },
-          { slug: 'petroglyph-raven',          title: 'Petroglyph Raven' },
-          { slug: 'energetic-crow',            title: 'Energetic Crow' },
-          { slug: 'grief',                     title: 'Grief' },
-          { slug: 'determined',                title: 'Determined' },
-          { slug: 'we-gonna-tread',            title: 'We Gonna Tread' },
-          { slug: 'make-america-native-again', title: 'Make America Native Again' },
-          { slug: 'encroachment',              title: 'Encroachment' },
-          { slug: 'superb-owl',                title: 'Superb Owl' },
-          { slug: 'night-hawk',                title: 'Night Hawk' },
-          { slug: 'ride-hard',                 title: 'Ride Hard' },
-        ];
+        var grid = document.getElementById('showcase-grid');
+        var tabs = document.querySelectorAll('.showcase-tab');
+        var allPrints = [];
+        var activeTab = 'newest';
 
-        // Shuffle
-        for (var i = pieces.length - 1; i > 0; i--) {
-          var j = Math.floor(Math.random() * (i + 1));
-          var tmp = pieces[i]; pieces[i] = pieces[j]; pieces[j] = tmp;
-        }
+        fetch('/search.json')
+          .then(function (r) { return r.json(); })
+          .then(function (data) {
+            allPrints = data;
+            renderTab('newest');
+          });
 
-        var track   = document.getElementById('carousel-track');
-        var dotsEl  = document.getElementById('carousel-dots');
-        var current = 0;
-        var timer;
-        var slides  = [];
-        var dots    = [];
-
-        pieces.forEach(function (p, i) {
-          var slide = document.createElement('div');
-          slide.className = 'carousel-slide' + (i === 0 ? ' active' : '');
-          slide.innerHTML =
-            '<a href="/prints/' + p.slug + '/" aria-label="' + p.title + ' — view this print">' +
-              '<img src="/prints/' + p.slug + '/' + p.slug + '-display.jpg"' +
-                   ' alt="' + p.title + ' — digital artwork by Tom Myer"' +
-                   ' loading="' + (i === 0 ? 'eager' : 'lazy') + '">' +
-              '<div class="carousel-caption">' +
-                '<span class="carousel-caption-title">' + p.title + '</span>' +
-                '<span class="carousel-caption-link">Buy this print →</span>' +
-              '</div>' +
-            '</a>';
-          track.appendChild(slide);
-          slides.push(slide);
-
-          var dot = document.createElement('button');
-          dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-          dot.setAttribute('aria-label', 'Go to slide ' + (i + 1));
-          (function (idx) {
-            dot.addEventListener('click', function () { go(idx); restart(); });
-          })(i);
-          dotsEl.appendChild(dot);
-          dots.push(dot);
+        tabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            tabs.forEach(function (t) { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+            tab.classList.add('active');
+            tab.setAttribute('aria-selected','true');
+            renderTab(tab.dataset.tab);
+          });
         });
 
-        function go(n) {
-          slides[current].classList.remove('active');
-          dots[current].classList.remove('active');
-          current = (n + pieces.length) % pieces.length;
-          slides[current].classList.add('active');
-          dots[current].classList.add('active');
+        function renderTab(tabName) {
+          activeTab = tabName;
+          var pieces;
+          if (tabName === 'newest') {
+            pieces = allPrints
+              .filter(function (p) { return p.date; })
+              .sort(function (a, b) { return b.date.localeCompare(a.date); })
+              .slice(0, 12);
+          } else {
+            pieces = allPrints.filter(function (p) {
+              return p.tags && p.tags.indexOf(tabName) !== -1;
+            });
+          }
+
+          grid.innerHTML = '';
+          pieces.forEach(function (p, i) {
+            var card = document.createElement('a');
+            card.href = '/prints/' + p.slug + '/';
+            card.className = 'showcase-card';
+            card.setAttribute('aria-label', p.title + ' — view this print');
+            card.innerHTML =
+              '<img src="/prints/' + p.slug + '/' + p.slug + '-thumb.jpg"' +
+                   ' alt="' + p.title + ' — digital artwork by Tom Myer"' +
+                   ' loading="' + (i < 4 ? 'eager' : 'lazy') + '">' +
+              '<div class="showcase-card-title">' + p.title + '</div>';
+            grid.appendChild(card);
+          });
         }
-
-        function next() { go(current + 1); }
-        function prev() { go(current - 1); }
-
-        function restart() {
-          clearInterval(timer);
-          timer = setInterval(next, 5000);
-        }
-
-        document.getElementById('carousel-next').addEventListener('click', function () { next(); restart(); });
-        document.getElementById('carousel-prev').addEventListener('click', function () { prev(); restart(); });
-
-        var section = document.querySelector('.gallery-carousel');
-        section.addEventListener('mouseenter', function () { clearInterval(timer); });
-        section.addEventListener('mouseleave', restart);
-
-        restart();
       })();
     </script>
 
 
-    <!-- ══════════════════════════
-         INTRO
-    ══════════════════════════════ -->
-    <section class="intro" aria-label="Introduction">
-      <div class="container">
-        <span class="label">Hodinǫ̱hsǫ́:nih &amp; Ngäbe-Buglé artist</span>
-        <h1>Nerd + Native<br>Digital Art</h1>
-        <p>I&#8217;m Tom Myer &#8212; a Hodinǫ̱hsǫ́:nih (Iroquois) and Ngäbe-Buglé (Guaymi) artist making digital work rooted in Indigenous identity, political resistance, and a childhood spent watching Star Wars and rolling dice. Raised on hair metal and Dungeons &amp; Dragons. A bit of a renegade.</p>
-        <div class="intro-buttons">
-          <a href="/prints/" class="btn btn-primary">Browse prints</a>
-          <a href="https://patreon.com/myerman" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Join Patreon</a>
-        </div>
-      </div>
-    </section>
 
     <!-- ══════════════════════════
          PATREON STRIP

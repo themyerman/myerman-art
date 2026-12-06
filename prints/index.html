@@ -51,6 +51,24 @@
       </header>
     </div>
 
+    <!-- ── Newest ────────────────────────────────────────── -->
+    <div class="container">
+      <section class="prints-section" aria-labelledby="section-newest">
+        <h2 class="prints-section-heading" id="section-newest">New Work</h2>
+        <p class="prints-section-desc">The latest pieces, fresh off the canvas.</p>
+        <div class="prints-grid" id="grid-newest"></div>
+      </section>
+    </div>
+
+    <!-- ── Featured ──────────────────────────────────────── -->
+    <div class="container">
+      <section class="prints-section" aria-labelledby="section-featured">
+        <h2 class="prints-section-heading" id="section-featured">Featured</h2>
+        <p class="prints-section-desc">Standout pieces from across the catalog.</p>
+        <div class="prints-grid" id="grid-featured"></div>
+      </section>
+    </div>
+
     <!-- ── Best Sellers ──────────────────────────────────── -->
     <div class="container">
       <section class="prints-section" aria-labelledby="section-best-sellers">
@@ -208,6 +226,33 @@
       var picks = shuffle(section.prints).slice(0, 4);
       grid.innerHTML = picks.map(card).join('');
     });
+
+    // Newest and Featured from search.json
+    fetch('/search.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var newestGrid = document.getElementById('grid-newest');
+        if (newestGrid) {
+          var newest = data
+            .filter(function (p) { return p.date; })
+            .sort(function (a, b) { return b.date.localeCompare(a.date); })
+            .slice(0, 4);
+          newestGrid.innerHTML = newest.map(function (p) {
+            return card({s: p.slug, t: p.title});
+          }).join('');
+        }
+
+        var featuredGrid = document.getElementById('grid-featured');
+        if (featuredGrid) {
+          var featured = data.filter(function (p) {
+            return p.tags && p.tags.indexOf('featured') !== -1;
+          });
+          var picks = shuffle(featured).slice(0, 4);
+          featuredGrid.innerHTML = picks.map(function (p) {
+            return card({s: p.slug, t: p.title});
+          }).join('');
+        }
+      });
   }());
   </script>
 </body>
