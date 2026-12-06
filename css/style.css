@@ -856,11 +856,11 @@ p { max-width: 68ch; }
   color: var(--text-muted);
 }
 
-/* Stepped color progression: gold → copper → bronze → dark bronze */
-.size-options .btn-size:nth-child(1) { background: #c9a96e; }
-.size-options .btn-size:nth-child(2) { background: #b8895a; }
-.size-options .btn-size:nth-child(3) { background: #9e6b42; }
-.size-options .btn-size:nth-child(4) { background: #7d4e2d; color: #f0dfc0; }
+/* Stepped color progression: gold → copper → rust → dark brown */
+.size-options .btn-size:nth-child(1) { background: #c9a96e; color: #1a1109; }
+.size-options .btn-size:nth-child(2) { background: #a0623a; color: #f5e6d0; }
+.size-options .btn-size:nth-child(3) { background: #7a3a1e; color: #f5e6d0; }
+.size-options .btn-size:nth-child(4) { background: #3d1a08; color: #f5e6d0; }
 
 .btn-size-dim { font-size: 1rem; }
 .btn-size-price { font-size: 0.85rem; opacity: 0.8; }
