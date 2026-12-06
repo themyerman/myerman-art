@@ -157,6 +157,10 @@
   'BRAIDED-UP':         '9×12',
   'TIPI-RAISING':       '9×12',
   'TOUCANS-COUNSEL':    '9×12',
+  'HEADDRESS':          '9×12',
+  'MOVING-ON':          '12×9',
+  'PRAYER':             '9×12',
+  'THREE-AUNTIES':      '12×9',
   };
 
   // Fallback map for cart items saved before slug was stored
@@ -308,6 +312,7 @@
       if (opts.image) item.image = opts.image;
       if (opts.price) item.price = opts.price;
       if (opts.href)  item.href  = opts.href;
+      if (opts.size)  item.size  = opts.size;
       cart.push(item);
       saveCart(cart);
     }
@@ -335,26 +340,27 @@
     badge.setAttribute('data-empty', count === 0 ? 'true' : 'false');
   }
 
-  // ── Print page: wire up Add to Cart button ──────────────────
-  var sku   = document.body.dataset.sku;
-  var title = document.body.dataset.title;
-  var slug  = document.body.dataset.slug;
+  // ── Print page: wire up multi-size Add to Cart buttons ────
+  var pageTitle = document.body.dataset.title;
+  var pageSlug  = document.body.dataset.slug;
 
-  if (sku && title) {
-    var btn = document.querySelector('.btn-add-to-cart');
-    if (btn) {
-      var inCart = !!getCart().find(function (i) { return i.sku === sku; });
-      if (inCart) {
+  if (pageTitle) {
+    document.querySelectorAll('.btn-add-to-cart').forEach(function (btn) {
+      var btnSku   = btn.dataset.sku;
+      var btnPrice = parseInt(btn.dataset.price, 10) || 30;
+      var btnSize  = btn.dataset.size;
+      if (!btnSku) return;
+      if (getCart().find(function (i) { return i.sku === btnSku; })) {
         btn.textContent = 'In your cart \u2713';
         btn.classList.add('in-cart');
       }
       btn.addEventListener('click', function () {
-        addItem(sku, title, slug);
+        addItem(btnSku, pageTitle, pageSlug, { price: btnPrice, size: btnSize });
         btn.textContent = 'In your cart \u2713';
         btn.classList.add('in-cart');
         updateBadge();
       });
-    }
+    });
   }
 
   // ── Pack page: wire up Add to Cart buttons ──────────────────

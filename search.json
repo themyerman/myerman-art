@@ -1,114 +1,334 @@
 [
   {
+    "slug": "headdress",
+    "title": "Headdress",
+    "tags": [
+      "portrait",
+      "figure",
+      "indigenous",
+      "headdress"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "slug": "moving-on",
+    "title": "Moving On",
+    "tags": [
+      "landscape",
+      "figure",
+      "indigenous",
+      "journey"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "slug": "prayer",
+    "title": "Prayer",
+    "tags": [
+      "portrait",
+      "figure",
+      "indigenous",
+      "spiritual"
+    ],
+    "date": "2026-12-06"
+  },
+  {
+    "slug": "three-aunties",
+    "title": "Three Aunties",
+    "tags": [
+      "landscape",
+      "figures",
+      "indigenous",
+      "family"
+    ],
+    "date": "2026-12-06"
+  },
+  {
     "slug": "toucans-counsel",
     "title": "The Toucan's Counsel",
-    "tags": ["toucan", "warrior", "counsel", "Central American", "Ngäbe-Buglé", "bird", "messenger", "folktale", "teal", "figure", "wisdom", "jungle"],
-    "story": "In Central American folktales and across Ngäbe-Buglé tradition, the toucan is no ordinary bird. It moves between worlds — a messenger, a carrier of wisdom from places the living can't reach on their own. When one lands near you and opens its bill, you're supposed to listen. This warrior isn't sure he wants to. Arms crossed, knife in hand, eyes set with the particular stubbornness of someone who has already made up their mind. The toucan leans in anyway. The sun watches. The foliage holds its breath. Will he listen? That's the question the painting leaves open — because it's always the question.",
+    "tags": [
+      "toucan",
+      "warrior",
+      "counsel",
+      "Central American",
+      "Ng\u00e4be-Bugl\u00e9",
+      "bird",
+      "messenger",
+      "folktale",
+      "teal",
+      "figure",
+      "wisdom",
+      "jungle"
+    ],
+    "story": "In Central American folktales and across Ng\u00e4be-Bugl\u00e9 tradition, the toucan is no ordinary bird. It moves between worlds \u2014 a messenger, a carrier of wisdom from places the living can't reach on their own. When one lands near you and opens its bill, you're supposed to listen. This warrior isn't sure he wants to. Arms crossed, knife in hand, eyes set with the particular stubbornness of someone who has already made up their mind. The toucan leans in anyway. The sun watches. The foliage holds its breath. Will he listen? That's the question the painting leaves open \u2014 because it's always the question.",
     "date": "2026-10-18"
   },
   {
     "slug": "braided-up",
     "title": "Braided Up",
-    "tags": ["braids", "portrait", "figure", "textile", "Indigenous", "woman", "ceremony", "traditional", "teal", "blue", "beadwork"],
-    "story": "The braid is a love language. Someone spent time on this — careful hands, careful love. This piece looks over the shoulder of a figure, head bowed, long black braids sweeping down against a teal sky. A traditional textile crosses the lower frame: diamonds, stripes, pink and yellow and green and brick red. The sun watches from the upper left. A quiet moment of preparation — of being made ready.",
+    "tags": [
+      "braids",
+      "portrait",
+      "figure",
+      "textile",
+      "Indigenous",
+      "woman",
+      "ceremony",
+      "traditional",
+      "teal",
+      "blue",
+      "beadwork"
+    ],
+    "story": "The braid is a love language. Someone spent time on this \u2014 careful hands, careful love. This piece looks over the shoulder of a figure, head bowed, long black braids sweeping down against a teal sky. A traditional textile crosses the lower frame: diamonds, stripes, pink and yellow and green and brick red. The sun watches from the upper left. A quiet moment of preparation \u2014 of being made ready.",
     "date": "2026-10-18"
   },
   {
     "slug": "tipi-raising",
     "title": "Tipi Raising",
-    "tags": ["tipi", "lodge", "ceremony", "landscape", "plains", "community", "Indigenous", "architecture", "moon", "earth", "teal", "rust"],
-    "story": "Before the tipi stands, the poles go up. This is the moment of becoming — the skeleton of home rising against layered sky. The poles cross in that familiar X, patient and purposeful, while geometric color blocks hold the world in balance. A gold moon at upper right. Dark earth and grass at the base. Community implied in what's off-frame: the hands that did this work together.",
+    "tags": [
+      "tipi",
+      "lodge",
+      "ceremony",
+      "landscape",
+      "plains",
+      "community",
+      "Indigenous",
+      "architecture",
+      "moon",
+      "earth",
+      "teal",
+      "rust"
+    ],
+    "story": "Before the tipi stands, the poles go up. This is the moment of becoming \u2014 the skeleton of home rising against layered sky. The poles cross in that familiar X, patient and purposeful, while geometric color blocks hold the world in balance. A gold moon at upper right. Dark earth and grass at the base. Community implied in what's off-frame: the hands that did this work together.",
     "date": "2026-10-18"
   },
   {
     "slug": "wampum-warrior",
     "title": "Wampum Warrior",
-    "tags": ["wampum", "warrior", "portrait", "beadwork", "forest", "figure", "Indigenous", "Haudenosaunee", "belt", "ceremony"],
-    "story": "Part of a series born out of my own wampum beading practice — sitting with the shells, learning what the work asks of you, letting that carry into the painting. The wampum belt he holds isn't decoration. It's record, it's treaty, it's identity. It's the thing that outlasted everything they tried to take. He stands in the trees carrying something older than the country that tried to erase it.",
+    "tags": [
+      "wampum",
+      "warrior",
+      "portrait",
+      "beadwork",
+      "forest",
+      "figure",
+      "Indigenous",
+      "Haudenosaunee",
+      "belt",
+      "ceremony"
+    ],
+    "story": "Part of a series born out of my own wampum beading practice \u2014 sitting with the shells, learning what the work asks of you, letting that carry into the painting. The wampum belt he holds isn't decoration. It's record, it's treaty, it's identity. It's the thing that outlasted everything they tried to take. He stands in the trees carrying something older than the country that tried to erase it.",
     "date": "2026-09-15"
   },
   {
     "slug": "war-captain",
     "title": "War Captain",
-    "tags": ["portrait", "warrior", "face", "burden", "community", "close-up", "figure", "red", "Indigenous", "sacrifice"],
-    "story": "This is not a celebration of violence. It's a meditation on what it costs. Someone has to be chosen — by the community, by necessity, by circumstance — to go and do what no one wants to do. I thought about what that face must look like. Not glory, not bloodlust. Something heavier than both: the full knowledge of what is being carried, and the decision to carry it anyway. For the people.",
+    "tags": [
+      "portrait",
+      "warrior",
+      "face",
+      "burden",
+      "community",
+      "close-up",
+      "figure",
+      "red",
+      "Indigenous",
+      "sacrifice"
+    ],
+    "story": "This is not a celebration of violence. It's a meditation on what it costs. Someone has to be chosen \u2014 by the community, by necessity, by circumstance \u2014 to go and do what no one wants to do. I thought about what that face must look like. Not glory, not bloodlust. Something heavier than both: the full knowledge of what is being carried, and the decision to carry it anyway. For the people.",
     "date": "2026-09-15"
   },
   {
     "slug": "wampum-bracelet",
     "title": "Wampum Bracelet",
-    "tags": ["wampum", "beadwork", "abstract", "bracelet", "pink", "blue", "red", "Haudenosaunee", "ceremony", "identity"],
-    "story": "I've been beading my own wampum — sitting with the shells, learning the patience the work demands, feeling what it means to make something bead by bead that carries that much history and meaning. I wanted to bring that energy into a painting. This one is semi-abstract, less about depicting wampum than about the color and power of it — the blue and red and white that carry so much more than decoration. The bracelet as artifact, as identity, as something alive.",
+    "tags": [
+      "wampum",
+      "beadwork",
+      "abstract",
+      "bracelet",
+      "pink",
+      "blue",
+      "red",
+      "Haudenosaunee",
+      "ceremony",
+      "identity"
+    ],
+    "story": "I've been beading my own wampum \u2014 sitting with the shells, learning the patience the work demands, feeling what it means to make something bead by bead that carries that much history and meaning. I wanted to bring that energy into a painting. This one is semi-abstract, less about depicting wampum than about the color and power of it \u2014 the blue and red and white that carry so much more than decoration. The bracelet as artifact, as identity, as something alive.",
     "date": "2026-09-15"
   },
   {
     "slug": "god-gave-us-this-land",
     "title": "God Gave Us This Land",
-    "tags": ["church", "colonialism", "skulls", "cross", "mission", "resistance", "history", "teal", "orange", "political"],
-    "story": "They brought the cross and called it salvation. They brought the mission and called it civilization. Underneath it all — underneath the church, underneath the doctrine, underneath the claim that God ordained what was done — are the bones of millions. The church was not separate from colonization. It was the engine of it. This piece doesn't look away from that.",
+    "tags": [
+      "church",
+      "colonialism",
+      "skulls",
+      "cross",
+      "mission",
+      "resistance",
+      "history",
+      "teal",
+      "orange",
+      "political"
+    ],
+    "story": "They brought the cross and called it salvation. They brought the mission and called it civilization. Underneath it all \u2014 underneath the church, underneath the doctrine, underneath the claim that God ordained what was done \u2014 are the bones of millions. The church was not separate from colonization. It was the engine of it. This piece doesn't look away from that.",
     "date": "2026-09-15"
   },
   {
     "slug": "energetic-crow",
     "title": "Energetic Crow",
-    "tags": ["crow", "bird", "morning", "sun", "symbols", "ancient", "geometric", "teal", "red", "yellow", "wires", "energy"],
-    "story": "The crow doesn't explain itself. It arrives with the morning sun, cuts through the noise of the wires and the ancient geometry of the world, and moves on. I was thinking about that energy — the crow as messenger, the sun as source, the symbols we've carried for thousands of years still humming with the same frequency they always had. All of it connected. All of it alive.",
+    "tags": [
+      "crow",
+      "bird",
+      "morning",
+      "sun",
+      "symbols",
+      "ancient",
+      "geometric",
+      "teal",
+      "red",
+      "yellow",
+      "wires",
+      "energy"
+    ],
+    "story": "The crow doesn't explain itself. It arrives with the morning sun, cuts through the noise of the wires and the ancient geometry of the world, and moves on. I was thinking about that energy \u2014 the crow as messenger, the sun as source, the symbols we've carried for thousands of years still humming with the same frequency they always had. All of it connected. All of it alive.",
     "date": "2026-09-15"
   },
   {
     "slug": "borealis",
     "title": "Borealis",
-    "tags": ["aurora", "borealis", "northern lights", "waterfall", "figure", "night", "green", "violet", "landscape", "land-sky"],
+    "tags": [
+      "aurora",
+      "borealis",
+      "northern lights",
+      "waterfall",
+      "figure",
+      "night",
+      "green",
+      "violet",
+      "landscape",
+      "land-sky"
+    ],
     "story": "A figure out of time immemorial stands at the edge of everything, watching the aurora spill down over a floating cliff into a waterfall that seems to fall out of the sky itself. Small, still, present.",
     "date": "2026-08-01"
   },
   {
     "slug": "she-carries-it",
     "title": "She Carries It",
-    "tags": ["portrait", "woman", "Indigenous", "braids", "beadwork", "people", "bold", "color"],
-    "story": "The weight of it is in her face — not burden, not defeat, but something quieter and more durable. She carries the memory of who she is, the knowledge of where she comes from, the names of people who came before. You don't see that on a face. You see what it makes of a face.",
+    "tags": [
+      "portrait",
+      "woman",
+      "Indigenous",
+      "braids",
+      "beadwork",
+      "people",
+      "bold",
+      "color"
+    ],
+    "story": "The weight of it is in her face \u2014 not burden, not defeat, but something quieter and more durable. She carries the memory of who she is, the knowledge of where she comes from, the names of people who came before. You don't see that on a face. You see what it makes of a face.",
     "date": "2026-07-20"
   },
   {
     "slug": "space-eagle",
     "title": "Space Eagle",
-    "tags": ["eagle", "cosmic", "stars", "night", "mesa", "landscape", "spirit", "nebula", "land-sky"],
-    "story": "Before the eagle was a symbol, it was a being. This one is made of stars and fire and the dark between galaxies — older than the flags that borrowed it, older than the nations that claimed it. It rises over the mesa the way it always has. The mesa doesn't move either.",
+    "tags": [
+      "eagle",
+      "cosmic",
+      "stars",
+      "night",
+      "mesa",
+      "landscape",
+      "spirit",
+      "nebula",
+      "land-sky"
+    ],
+    "story": "Before the eagle was a symbol, it was a being. This one is made of stars and fire and the dark between galaxies \u2014 older than the flags that borrowed it, older than the nations that claimed it. It rises over the mesa the way it always has. The mesa doesn't move either.",
     "date": "2026-07-20"
   },
   {
     "slug": "turtle-lodge",
     "title": "Turtle Lodge",
-    "tags": ["tipi", "turtle", "lodge", "abstract", "red", "yellow", "sun", "Indigenous", "home"],
-    "story": "The lodge is home and the turtle is home and they are the same thing — shelter carried with you, wherever you go, however far from the land you were born on. The turtles painted on the canvas are not decoration. They are a statement of presence. The sun has seen it all before.",
+    "tags": [
+      "tipi",
+      "turtle",
+      "lodge",
+      "abstract",
+      "red",
+      "yellow",
+      "sun",
+      "Indigenous",
+      "home"
+    ],
+    "story": "The lodge is home and the turtle is home and they are the same thing \u2014 shelter carried with you, wherever you go, however far from the land you were born on. The turtles painted on the canvas are not decoration. They are a statement of presence. The sun has seen it all before.",
     "date": "2026-07-20"
   },
   {
     "slug": "buffalo-calf-road-woman",
     "title": "Buffalo Calf Road Woman",
-    "tags": ["Cheyenne", "warrior", "woman", "horse", "history", "battle", "people", "Indigenous", "hero"],
-    "story": "150 years ago today, the Cheyenne and Lakota handed the U.S. Army its worst defeat on the northern plains. Buffalo Calf Road Woman was there — at the Rosebud nine days earlier, riding into the firefight to pull her wounded brother out alive, and at the Greasy Grass on June 25, 1876, where she unhorsed Custer. The Cheyenne called the Rosebud the Battle Where the Girl Saved Her Brother. She deserves her name on the wall.",
+    "tags": [
+      "Cheyenne",
+      "warrior",
+      "woman",
+      "horse",
+      "history",
+      "battle",
+      "people",
+      "Indigenous",
+      "hero"
+    ],
+    "story": "150 years ago today, the Cheyenne and Lakota handed the U.S. Army its worst defeat on the northern plains. Buffalo Calf Road Woman was there \u2014 at the Rosebud nine days earlier, riding into the firefight to pull her wounded brother out alive, and at the Greasy Grass on June 25, 1876, where she unhorsed Custer. The Cheyenne called the Rosebud the Battle Where the Girl Saved Her Brother. She deserves her name on the wall.",
     "date": "2026-06-25"
   },
   {
     "slug": "summer-meetup",
     "title": "Summer Meetup",
-    "tags": ["tipi", "mountain", "wildflowers", "gathering", "summer", "landscape", "sunset", "Indigenous", "land-sky"],
-    "story": "The gathering season — when families traveled to the high country because that's what you did when the wildflowers came in. You packed up, you made the journey, you found your people. The mountain holds everything in place. The stream finds its way through. The tipis are pitched, the sun is setting behind the peak, and everyone is exactly where they're supposed to be. This is memory and ceremony happening at the same time.",
+    "tags": [
+      "tipi",
+      "mountain",
+      "wildflowers",
+      "gathering",
+      "summer",
+      "landscape",
+      "sunset",
+      "Indigenous",
+      "land-sky"
+    ],
+    "story": "The gathering season \u2014 when families traveled to the high country because that's what you did when the wildflowers came in. You packed up, you made the journey, you found your people. The mountain holds everything in place. The stream finds its way through. The tipis are pitched, the sun is setting behind the peak, and everyone is exactly where they're supposed to be. This is memory and ceremony happening at the same time.",
     "date": "2026-06-22"
   },
   {
     "slug": "sun-worship",
     "title": "Sun Worship",
-    "tags": ["figure", "woman", "sun", "geometric", "pattern", "skirt", "Indigenous", "people", "bold", "color"],
-    "story": "She's not performing for you. The sun is for her — that small circle in the corner, watching. Her arm carries geometric patterns that belong to her. Her skirt is full of color that belongs to her. She's facing away because this moment is hers, not yours. That's what worship looks like: private, deliberate, completely her own.",
+    "tags": [
+      "figure",
+      "woman",
+      "sun",
+      "geometric",
+      "pattern",
+      "skirt",
+      "Indigenous",
+      "people",
+      "bold",
+      "color"
+    ],
+    "story": "She's not performing for you. The sun is for her \u2014 that small circle in the corner, watching. Her arm carries geometric patterns that belong to her. Her skirt is full of color that belongs to her. She's facing away because this moment is hers, not yours. That's what worship looks like: private, deliberate, completely her own.",
     "date": "2026-06-22"
   },
   {
     "slug": "turtles-dream",
     "title": "Turtle's Dream",
-    "tags": ["turtle", "abstract", "medicine wheel", "four directions", "Turtle Island", "Indigenous", "dreamscape", "arrows", "color"],
-    "story": "Turtle Island — that's what many First Nations call this place. The turtle carries the world on its back: patient, ancient, still here. Here the turtle floats in a field of color and signal, the four directions marked on its shell, arrows pointing everywhere at once. It's not a map you can follow. It's a map the turtle already knows.",
+    "tags": [
+      "turtle",
+      "abstract",
+      "medicine wheel",
+      "four directions",
+      "Turtle Island",
+      "Indigenous",
+      "dreamscape",
+      "arrows",
+      "color"
+    ],
+    "story": "Turtle Island \u2014 that's what many First Nations call this place. The turtle carries the world on its back: patient, ancient, still here. Here the turtle floats in a field of color and signal, the four directions marked on its shell, arrows pointing everywhere at once. It's not a map you can follow. It's a map the turtle already knows.",
     "date": "2026-06-22"
   },
   {
@@ -126,7 +346,7 @@
       "nature",
       "land-sky"
     ],
-    "story": "There's a season when even the hardest ground gives something back—when the desert floor erupts in color like it's been waiting the whole year to say so. I painted this mesa standing the way it always has, sun behind it, a hawk riding the air above, and let the wildflowers do something the rock can't: bloom loud, bloom bright, bloom like it's certain to happen again. That contrast is the whole piece—the unmovable and the renewing, the ancient and the alive, sharing the same patch of earth.",
+    "story": "There's a season when even the hardest ground gives something back\u2014when the desert floor erupts in color like it's been waiting the whole year to say so. I painted this mesa standing the way it always has, sun behind it, a hawk riding the air above, and let the wildflowers do something the rock can't: bloom loud, bloom bright, bloom like it's certain to happen again. That contrast is the whole piece\u2014the unmovable and the renewing, the ancient and the alive, sharing the same patch of earth.",
     "date": "2026-06-06"
   },
   {
@@ -144,7 +364,7 @@
       "sky",
       "nature"
     ],
-    "story": "I painted this to feel the way a thunderstorm feels—that moment right before everything breaks open, when the light gets strange and the air goes electric. The landscape is just an anchor for that sky, those colors, that sense of power moving through the world. I work loose because that's how nature actually moves, in brushstrokes and chaos, not clean lines.",
+    "story": "I painted this to feel the way a thunderstorm feels\u2014that moment right before everything breaks open, when the light gets strange and the air goes electric. The landscape is just an anchor for that sky, those colors, that sense of power moving through the world. I work loose because that's how nature actually moves, in brushstrokes and chaos, not clean lines.",
     "date": "2026-06-05"
   },
   {
@@ -180,7 +400,7 @@
       "digital-art",
       "serious"
     ],
-    "story": "I painted this figure standing against a sky that's burning out, their red face paint and headdress steady and unflinching. There's something in that serious gaze that says we've been through worse and we're still here—that's what resilience actually looks like to me, not some motivational poster but a person who knows what they're carrying. The purple and yellow aren't pretty for pretty's sake; they're the colors of endings that somehow become beginnings.",
+    "story": "I painted this figure standing against a sky that's burning out, their red face paint and headdress steady and unflinching. There's something in that serious gaze that says we've been through worse and we're still here\u2014that's what resilience actually looks like to me, not some motivational poster but a person who knows what they're carrying. The purple and yellow aren't pretty for pretty's sake; they're the colors of endings that somehow become beginnings.",
     "date": "2026-06-05"
   },
   {
@@ -197,7 +417,7 @@
       "sun",
       "prairie"
     ],
-    "story": "The bison is still here. That matters more than it sounds — there was a time not long ago when that was not true, when the plains were emptied deliberately and the people who depended on the herds knew exactly what that meant. This one carries the old marks: petroglyphs worn into the fur like memory that won't wash out. The sun is strong. The grass is dry. The animal stands like it always has — like it will keep standing.",
+    "story": "The bison is still here. That matters more than it sounds \u2014 there was a time not long ago when that was not true, when the plains were emptied deliberately and the people who depended on the herds knew exactly what that meant. This one carries the old marks: petroglyphs worn into the fur like memory that won't wash out. The sun is strong. The grass is dry. The animal stands like it always has \u2014 like it will keep standing.",
     "date": "2026-05-18"
   },
   {
@@ -214,7 +434,7 @@
       "grudge",
       "feathers"
     ],
-    "story": "Close. That is the word for this painting. You can see every feather, every glint in that eye. Crows show up everywhere along Colorado's Front Range — in parking lots, on fences, watching you from telephone wires. This one is watching. Crows remember faces. They hold grudges, pass them to their young, and use tools. Whatever you think a bird knows, a crow knows more.",
+    "story": "Close. That is the word for this painting. You can see every feather, every glint in that eye. Crows show up everywhere along Colorado's Front Range \u2014 in parking lots, on fences, watching you from telephone wires. This one is watching. Crows remember faces. They hold grudges, pass them to their young, and use tools. Whatever you think a bird knows, a crow knows more.",
     "date": "2026-05-01"
   },
   {
@@ -231,7 +451,7 @@
       "speed",
       "colorado"
     ],
-    "story": "Small, fast, and not interested in your opinion of it. The merlin is a compact falcon — maybe the size of a blue jay — with the attitude of something twice its size. I have seen maybe two in my life. This painting is my attempt to hold onto what those moments felt like: the electric surprise of an apex predator small enough to fit in your hand.",
+    "story": "Small, fast, and not interested in your opinion of it. The merlin is a compact falcon \u2014 maybe the size of a blue jay \u2014 with the attitude of something twice its size. I have seen maybe two in my life. This painting is my attempt to hold onto what those moments felt like: the electric surprise of an apex predator small enough to fit in your hand.",
     "date": "2026-05-01"
   },
   {
@@ -267,7 +487,7 @@
       "stillness",
       "ceremony"
     ],
-    "story": "She has found her still point. Red dress, warm sun, the world going on somewhere behind her — none of it reaching her. There is a particular kind of strength in not engaging, in choosing your own calm over someone else's chaos. This is that strength. It looks effortless because she has practiced it.",
+    "story": "She has found her still point. Red dress, warm sun, the world going on somewhere behind her \u2014 none of it reaching her. There is a particular kind of strength in not engaging, in choosing your own calm over someone else's chaos. This is that strength. It looks effortless because she has practiced it.",
     "date": "2026-05-01"
   },
   {
@@ -282,7 +502,7 @@
       "ancestral",
       "composition"
     ],
-    "story": "I make a lot of figurative work — but I started with abstracts, fascinated with composition and the power of suggestion.",
+    "story": "I make a lot of figurative work \u2014 but I started with abstracts, fascinated with composition and the power of suggestion.",
     "date": "2026-04-16"
   },
   {
@@ -339,7 +559,7 @@
       "color",
       "geometric"
     ],
-    "story": "Abstract feathers. Across the Americas, featherwork runs deep — ceremony, identity, status, prayer.",
+    "story": "Abstract feathers. Across the Americas, featherwork runs deep \u2014 ceremony, identity, status, prayer.",
     "date": "2026-04-16"
   },
   {
@@ -369,7 +589,7 @@
       "sold",
       "private collection"
     ],
-    "story": "For all the Indigenous faces that have ever existed in the Americas — and for the fact that their blood still runs in all of us.",
+    "story": "For all the Indigenous faces that have ever existed in the Americas \u2014 and for the fact that their blood still runs in all of us.",
     "date": "2026-04-18"
   },
   {
@@ -401,7 +621,7 @@
       "Ojibwe",
       "beauty"
     ],
-    "story": "I wanted to capture the beauty of the indigenous women in my life — Apache, Lakota, Ojibwe — around me now.",
+    "story": "I wanted to capture the beauty of the indigenous women in my life \u2014 Apache, Lakota, Ojibwe \u2014 around me now.",
     "date": "2026-04-16"
   },
   {
@@ -445,7 +665,7 @@
       "tradition",
       "Indigenous"
     ],
-    "story": "About ceremony, and the things we do to mark the moments that matter — what we carry into the next part of life.",
+    "story": "About ceremony, and the things we do to mark the moments that matter \u2014 what we carry into the next part of life.",
     "date": "2026-04-16"
   },
   {
@@ -518,7 +738,7 @@
       "morning",
       "light"
     ],
-    "story": "Every river valley I've ever stood in at first light — that specific quiet, that specific colour, the feeling the world is about to start again.",
+    "story": "Every river valley I've ever stood in at first light \u2014 that specific quiet, that specific colour, the feeling the world is about to start again.",
     "date": "2026-04-16"
   },
   {
@@ -552,7 +772,7 @@
       "iron",
       "portrait"
     ],
-    "story": "For my grandmother — kind and happy, but made of iron. She would stop at nothing to defend her family and land.",
+    "story": "For my grandmother \u2014 kind and happy, but made of iron. She would stop at nothing to defend her family and land.",
     "date": "2026-04-16"
   },
   {
@@ -568,7 +788,7 @@
       "portrait",
       "aztec"
     ],
-    "story": "A Mesoamerican warrior, war club raised. His face is grim — this is not a man who takes what he's doing lightly.",
+    "story": "A Mesoamerican warrior, war club raised. His face is grim \u2014 this is not a man who takes what he's doing lightly.",
     "date": "2026-04-17"
   },
   {
@@ -591,12 +811,12 @@
       "woman",
       "female",
       "Panama",
-      "Emberá",
-      "Ngäbe-Buglé",
+      "Ember\u00e1",
+      "Ng\u00e4be-Bugl\u00e9",
       "river",
       "Central America"
     ],
-    "story": "My mother's people are Ngäbe-Buglé from Panama. The Emberá are their neighbors. A portrait of a woman bathing at the river.",
+    "story": "My mother's people are Ng\u00e4be-Bugl\u00e9 from Panama. The Ember\u00e1 are their neighbors. A portrait of a woman bathing at the river.",
     "date": "2026-04-16"
   },
   {
@@ -691,7 +911,7 @@
       "conquistador",
       "history"
     ],
-    "story": "A rage that doesn't explode — it concentrates. The fierceness it took to not back down against the Spanish conquerors.",
+    "story": "A rage that doesn't explode \u2014 it concentrates. The fierceness it took to not back down against the Spanish conquerors.",
     "date": "2026-04-16"
   },
   {
@@ -706,7 +926,7 @@
       "Mona Lisa",
       "Da Vinci"
     ],
-    "story": "Tradition and technology were never opposites. Also a wink at Da Vinci — this is my Mona Lisa.",
+    "story": "Tradition and technology were never opposites. Also a wink at Da Vinci \u2014 this is my Mona Lisa.",
     "date": "2026-04-16"
   },
   {
@@ -719,7 +939,7 @@
       "spacecraft",
       "mission"
     ],
-    "story": "Not every mission goes clean. Indigenous resilience isn't about perfect landings — it's about getting back up.",
+    "story": "Not every mission goes clean. Indigenous resilience isn't about perfect landings \u2014 it's about getting back up.",
     "date": "2026-04-18"
   },
   {
@@ -761,7 +981,7 @@
       "forever",
       "warrior"
     ],
-    "story": "Not defiant for a moment or a movement — forever. Generations of resistance, encoded in the stance, in the refusal to disappear.",
+    "story": "Not defiant for a moment or a movement \u2014 forever. Generations of resistance, encoded in the stance, in the refusal to disappear.",
     "date": "2026-04-18"
   },
   {
@@ -802,7 +1022,7 @@
       "Indigenous futures",
       "bestseller"
     ],
-    "story": "Indigenous people in charge of things — not as fantasy, but as a correction of a historical wrong. The first in the Futurism series.",
+    "story": "Indigenous people in charge of things \u2014 not as fantasy, but as a correction of a historical wrong. The first in the Futurism series.",
     "date": "2026-04-16"
   },
   {
@@ -816,7 +1036,7 @@
       "cosmos",
       "stars"
     ],
-    "story": "Indigenous in space — not as metaphor, but as fact. The Indiginaut carries the land with them into the cosmos.",
+    "story": "Indigenous in space \u2014 not as metaphor, but as fact. The Indiginaut carries the land with them into the cosmos.",
     "date": "2026-04-18"
   },
   {
@@ -859,7 +1079,7 @@
       "memory",
       "continuity"
     ],
-    "story": "A tribute to the ones who keep going and keep everything else going — machines, yes, but also ceremony, language, memory.",
+    "story": "A tribute to the ones who keep going and keep everything else going \u2014 machines, yes, but also ceremony, language, memory.",
     "date": "2026-04-18"
   },
   {
@@ -873,7 +1093,7 @@
       "launch",
       "Indigenous futures"
     ],
-    "story": "Liftoff isn't just mechanical — it's the decision to go, to reach, to claim something that was always yours.",
+    "story": "Liftoff isn't just mechanical \u2014 it's the decision to go, to reach, to claim something that was always yours.",
     "date": "2026-04-18"
   },
   {
@@ -1045,7 +1265,7 @@
       "focus",
       "nature"
     ],
-    "story": "Stillness before the shot. The hunter isn't moving — everything inside is absolutely focused, and the land holds its breath.",
+    "story": "Stillness before the shot. The hunter isn't moving \u2014 everything inside is absolutely focused, and the land holds its breath.",
     "date": "2026-04-18"
   },
   {
@@ -1074,7 +1294,7 @@
       "recovery",
       "land"
     ],
-    "story": "There were 30–60 million bison. Then fewer than a thousand. The slaughter was deliberate. The herds are coming back.",
+    "story": "There were 30\u201360 million bison. Then fewer than a thousand. The slaughter was deliberate. The herds are coming back.",
     "date": "2026-04-16"
   },
   {
@@ -1090,7 +1310,7 @@
       "justice",
       "memorial"
     ],
-    "story": "Missing and Murdered Indigenous Women — not a statistic. It is a mother, a sister, a daughter, a friend.",
+    "story": "Missing and Murdered Indigenous Women \u2014 not a statistic. It is a mother, a sister, a daughter, a friend.",
     "date": "2026-04-16"
   },
   {
@@ -1106,7 +1326,7 @@
       "birchbark",
       "quiet"
     ],
-    "story": "Thinking about woodland ancestors in birchbark canoes. Not the heroic war party — the quieter moment. Fishing at night.",
+    "story": "Thinking about woodland ancestors in birchbark canoes. Not the heroic war party \u2014 the quieter moment. Fishing at night.",
     "date": "2026-04-16"
   },
   {
@@ -1136,7 +1356,7 @@
       "resistance",
       "language"
     ],
-    "story": "About transmission — the way culture, language, knowledge, and survival instinct get passed from body to body.",
+    "story": "About transmission \u2014 the way culture, language, knowledge, and survival instinct get passed from body to body.",
     "date": "2026-04-16"
   },
   {
@@ -1252,7 +1472,7 @@
       "sovereignty",
       "Indigenous"
     ],
-    "story": "One word. The history of Indigenous people is a history of resistance — the word has lived in our bones longer than the movement borrowed it.",
+    "story": "One word. The history of Indigenous people is a history of resistance \u2014 the word has lived in our bones longer than the movement borrowed it.",
     "date": "2026-04-18"
   },
   {
@@ -1415,7 +1635,7 @@
       "stars",
       "landscape"
     ],
-    "story": "The Flatirons at night with the Milky Way overhead and three buffalo. The animal, the mountain, the cosmos — all at once.",
+    "story": "The Flatirons at night with the Milky Way overhead and three buffalo. The animal, the mountain, the cosmos \u2014 all at once.",
     "date": "2026-04-16"
   },
   {
@@ -1445,7 +1665,7 @@
       "sold",
       "private collection"
     ],
-    "story": "For the chiefs I've known throughout the Americas — wise and funny and full of stories. Leaders by trust, not title.",
+    "story": "For the chiefs I've known throughout the Americas \u2014 wise and funny and full of stories. Leaders by trust, not title.",
     "date": "2026-04-18"
   },
   {
@@ -1474,7 +1694,7 @@
       "ceremony",
       "sacred"
     ],
-    "story": "The Thunderbird presides — a lodge held under its protection, who brings rain and lightning and the kind of power that clears the air.",
+    "story": "The Thunderbird presides \u2014 a lodge held under its protection, who brings rain and lightning and the kind of power that clears the air.",
     "date": "2026-04-18"
   },
   {
@@ -1520,7 +1740,7 @@
       "sold",
       "private collection"
     ],
-    "story": "Made in honor of all the uncles I've seen at powwow — keeping up the traditions, carrying the knowledge forward.",
+    "story": "Made in honor of all the uncles I've seen at powwow \u2014 keeping up the traditions, carrying the knowledge forward.",
     "date": "2026-04-18"
   },
   {
@@ -1610,7 +1830,7 @@
       "rare",
       "hope"
     ],
-    "story": "The birth of a white buffalo calf is a sacred sign in Lakota tradition — a prophecy being fulfilled, a call to unity and healing.",
+    "story": "The birth of a white buffalo calf is a sacred sign in Lakota tradition \u2014 a prophecy being fulfilled, a call to unity and healing.",
     "date": "2026-04-16"
   },
   {
@@ -1639,7 +1859,7 @@
       "wildlife",
       "voice"
     ],
-    "story": "Not howling — singing. Singing implies intention. Community. A voice raised toward something. This wolf is mid-song.",
+    "story": "Not howling \u2014 singing. Singing implies intention. Community. A voice raised toward something. This wolf is mid-song.",
     "date": "2026-04-16"
   },
   {
@@ -1666,7 +1886,7 @@
       "dream",
       "series"
     ],
-    "story": "The sixth in the series. The shapes keep evolving — this time pulling from memory, not intention. Something between a glyph and a dream.",
+    "story": "The sixth in the series. The shapes keep evolving \u2014 this time pulling from memory, not intention. Something between a glyph and a dream.",
     "date": "2026-04-22"
   },
   {
@@ -1683,7 +1903,7 @@
       "sleep",
       "boulder"
     ],
-    "story": "Painted during Boulder's fall — the season when everything prepares to sleep. The leaf form at the center holds the sun like a seed holds warmth through winter. The earth doesn't die; it rests.",
+    "story": "Painted during Boulder's fall \u2014 the season when everything prepares to sleep. The leaf form at the center holds the sun like a seed holds warmth through winter. The earth doesn't die; it rests.",
     "date": "2026-04-25"
   },
   {
@@ -1699,7 +1919,7 @@
       "figure",
       "ritual"
     ],
-    "story": "Ceremony and prayer. A figure stands with arms raised toward a sun that fills the sky — the old gesture, unchanged across thousands of years.",
+    "story": "Ceremony and prayer. A figure stands with arms raised toward a sun that fills the sky \u2014 the old gesture, unchanged across thousands of years.",
     "date": "2026-04-25"
   },
   {
@@ -1731,7 +1951,7 @@
       "ceremony",
       "wisdom"
     ],
-    "story": "They came before us and they're still here — in the land, in the blood, in the way we move through the world. This is that sense of direction that comes from deep time.",
+    "story": "They came before us and they're still here \u2014 in the land, in the blood, in the way we move through the world. This is that sense of direction that comes from deep time.",
     "date": "2026-04-22"
   },
   {
@@ -1745,7 +1965,7 @@
       "landscape",
       "spiritual"
     ],
-    "story": "A vision. The buffalo that ran across this continent in their millions are not entirely gone — they persist in dreams and ceremony and art and the slow memory of the land.",
+    "story": "A vision. The buffalo that ran across this continent in their millions are not entirely gone \u2014 they persist in dreams and ceremony and art and the slow memory of the land.",
     "date": "2026-04-22"
   },
   {
@@ -1760,7 +1980,7 @@
       "dawn",
       "land"
     ],
-    "story": "First light hitting red rock. Canyon country has been home to people for thousands of years. This is dawn from the rim — that moment when the world remembers it's alive.",
+    "story": "First light hitting red rock. Canyon country has been home to people for thousands of years. This is dawn from the rim \u2014 that moment when the world remembers it's alive.",
     "date": "2026-04-22"
   },
   {
@@ -1774,7 +1994,7 @@
       "nature",
       "animals"
     ],
-    "story": "Two young bears discovering the world. Everything is still new to them. I wanted to catch that moment of pure curiosity — no fear yet, just wonder.",
+    "story": "Two young bears discovering the world. Everything is still new to them. I wanted to catch that moment of pure curiosity \u2014 no fear yet, just wonder.",
     "date": "2026-04-22"
   },
   {
@@ -1788,7 +2008,7 @@
       "landscape",
       "freedom"
     ],
-    "story": "Between earth and sky. The feeling when you're up high enough that the weight of everything releases. Inspired by ceremony — the way the right moment can make you feel untethered from gravity.",
+    "story": "Between earth and sky. The feeling when you're up high enough that the weight of everything releases. Inspired by ceremony \u2014 the way the right moment can make you feel untethered from gravity.",
     "date": "2026-04-22"
   },
   {
@@ -1802,7 +2022,7 @@
       "indigenous futurism",
       "protection"
     ],
-    "story": "Indigenous futurism means we're not just survivors — we're guardians. On patrol is about vigilance, about the knowledge that protection of land and people is sacred work that never ends.",
+    "story": "Indigenous futurism means we're not just survivors \u2014 we're guardians. On patrol is about vigilance, about the knowledge that protection of land and people is sacred work that never ends.",
     "date": "2026-04-22"
   },
   {
@@ -1816,7 +2036,7 @@
       "tradition",
       "tomorrow"
     ],
-    "story": "The moment before departure. In the future I imagine, readiness looks like this — equipped with tradition, carrying the old knowledge, aimed at tomorrow.",
+    "story": "The moment before departure. In the future I imagine, readiness looks like this \u2014 equipped with tradition, carrying the old knowledge, aimed at tomorrow.",
     "date": "2026-04-22"
   },
   {
@@ -1830,7 +2050,7 @@
       "indigenous futurism",
       "strength"
     ],
-    "story": "Power without recklessness. In my futurism, the warriors have discipline — they know the difference between strength and cruelty. Trigger discipline is more than technique; it's a philosophy of restraint.",
+    "story": "Power without recklessness. In my futurism, the warriors have discipline \u2014 they know the difference between strength and cruelty. Trigger discipline is more than technique; it's a philosophy of restraint.",
     "date": "2026-04-22"
   },
   {
@@ -1844,7 +2064,7 @@
       "indigenous futurism",
       "universe"
     ],
-    "story": "Indigenous peoples have always known what Carl Sagan later named — we come from the stars and we will return to them. This is the cosmic dimension of native identity, rendered in light.",
+    "story": "Indigenous peoples have always known what Carl Sagan later named \u2014 we come from the stars and we will return to them. This is the cosmic dimension of native identity, rendered in light.",
     "date": "2026-04-22"
   },
   {
@@ -1858,7 +2078,7 @@
       "clan",
       "community"
     ],
-    "story": "Nations coming together. This is what sovereignty looks like from the inside — not isolation but connection, ceremony, the deliberate act of gathering to remember who we are and what we carry.",
+    "story": "Nations coming together. This is what sovereignty looks like from the inside \u2014 not isolation but connection, ceremony, the deliberate act of gathering to remember who we are and what we carry.",
     "date": "2026-04-22"
   },
   {
@@ -1872,7 +2092,7 @@
       "survival",
       "portrait"
     ],
-    "story": "We are still here. And sometimes, we are joyful. This is not about forgetting — it's about refusing to let grief be the whole story. Joy is resistance. Joy is survival made visible.",
+    "story": "We are still here. And sometimes, we are joyful. This is not about forgetting \u2014 it's about refusing to let grief be the whole story. Joy is resistance. Joy is survival made visible.",
     "date": "2026-04-22"
   },
   {
@@ -1887,7 +2107,7 @@
       "spiritual",
       "raven"
     ],
-    "story": "The medicine wheel maps the cosmos — four directions, four seasons, four stages of life. The crow carries that knowledge, watches the wheel turn, knows exactly what it means.",
+    "story": "The medicine wheel maps the cosmos \u2014 four directions, four seasons, four stages of life. The crow carries that knowledge, watches the wheel turn, knows exactly what it means.",
     "date": "2026-04-22"
   },
   {
@@ -1901,7 +2121,7 @@
       "communication",
       "ancestors"
     ],
-    "story": "Cut into rock thousands of years ago, the hunter persists. These figures are not primitive — they are precise communications across deep time. Every stroke was intentional. Every mark is still speaking.",
+    "story": "Cut into rock thousands of years ago, the hunter persists. These figures are not primitive \u2014 they are precise communications across deep time. Every stroke was intentional. Every mark is still speaking.",
     "date": "2026-04-22"
   },
   {
@@ -1916,7 +2136,7 @@
       "sovereignty",
       "political"
     ],
-    "story": "The phrase gets weaponized by the wrong people. This is what it looks like when it means something true — when standing your ground means protecting your people, your land, your way of life.",
+    "story": "The phrase gets weaponized by the wrong people. This is what it looks like when it means something true \u2014 when standing your ground means protecting your people, your land, your way of life.",
     "date": "2026-04-22"
   },
   {
@@ -1931,7 +2151,7 @@
       "protection",
       "animals"
     ],
-    "story": "Home is wherever the young are kept safe. This is a study in nesting — the precision and care that animals bring to making a place where new life can begin and be protected.",
+    "story": "Home is wherever the young are kept safe. This is a study in nesting \u2014 the precision and care that animals bring to making a place where new life can begin and be protected.",
     "date": "2026-04-22"
   },
   {
@@ -1946,7 +2166,7 @@
       "wildlife",
       "animals"
     ],
-    "story": "Three wolves, three sisters. The wolf pack is organized around relationship — the particular intimacy of sisters, which in wolf society is the foundation of everything. Pack is family. Family is survival.",
+    "story": "Three wolves, three sisters. The wolf pack is organized around relationship \u2014 the particular intimacy of sisters, which in wolf society is the foundation of everything. Pack is family. Family is survival.",
     "date": "2026-04-22"
   },
   {
@@ -1961,7 +2181,7 @@
       "watching",
       "wisdom"
     ],
-    "story": "Watching without end. The old ones kept vigil — over the young, over the sacred places, over the knowledge that keeps us whole. This is that practice, rendered in light and color across time.",
+    "story": "Watching without end. The old ones kept vigil \u2014 over the young, over the sacred places, over the knowledge that keeps us whole. This is that practice, rendered in light and color across time.",
     "date": "2026-04-22"
   },
   {
@@ -1976,7 +2196,7 @@
       "sovereignty",
       "warrior"
     ],
-    "story": "Resistance isn't a moment — it's a continuum. Our ancestors resisted. We resist now. Those who come after us will resist too. This is what that looks like when you collapse the timeline: the same fire, carried forward through every generation.",
+    "story": "Resistance isn't a moment \u2014 it's a continuum. Our ancestors resisted. We resist now. Those who come after us will resist too. This is what that looks like when you collapse the timeline: the same fire, carried forward through every generation.",
     "date": "2026-04-22"
   },
   {
@@ -1991,7 +2211,7 @@
       "homeland",
       "sovereignty"
     ],
-    "story": "American Horse was a chief of the Oglala Lakota — a leader who held his people together through the Indian Wars, negotiated under impossible pressure, and never stopped fighting for what his nation needed. This horse carries that name and that weight. Alone against the open land, still standing, the sky behind it unchanged.",
+    "story": "American Horse was a chief of the Oglala Lakota \u2014 a leader who held his people together through the Indian Wars, negotiated under impossible pressure, and never stopped fighting for what his nation needed. This horse carries that name and that weight. Alone against the open land, still standing, the sky behind it unchanged.",
     "date": "2026-05-15"
   },
   {
@@ -2008,7 +2228,7 @@
       "freedom",
       "pre-contact"
     ],
-    "story": "Three wolves move through old-growth forest under a sun so close it feels ceremonial. This is the world as it was — when the wolves ranged freely across every mountain and valley on the continent. The sun sees them. The trees hold them. Nothing in this painting has been fenced, managed, or removed.",
+    "story": "Three wolves move through old-growth forest under a sun so close it feels ceremonial. This is the world as it was \u2014 when the wolves ranged freely across every mountain and valley on the continent. The sun sees them. The trees hold them. Nothing in this painting has been fenced, managed, or removed.",
     "date": "2026-05-15"
   },
   {
@@ -2024,7 +2244,7 @@
       "hills",
       "relational"
     ],
-    "story": "Before the word wilderness existed, this land was home. The hills, the sky, the water — specific, known, lived in. This piece is the beginning of the Homeland series: land as inhabited, relational, and alive. Not scenery. Not backdrop. A place where people have always been.",
+    "story": "Before the word wilderness existed, this land was home. The hills, the sky, the water \u2014 specific, known, lived in. This piece is the beginning of the Homeland series: land as inhabited, relational, and alive. Not scenery. Not backdrop. A place where people have always been.",
     "date": "2026-05-15"
   },
   {
@@ -2040,7 +2260,7 @@
       "movement",
       "buffalo"
     ],
-    "story": "Horses and riders crossing open country — the rhythm of migration that Plains nations kept for thousands of years. Not displacement. Not flight. Movement as a way of life, the seasons calling them, the land itself familiar in every direction.",
+    "story": "Horses and riders crossing open country \u2014 the rhythm of migration that Plains nations kept for thousands of years. Not displacement. Not flight. Movement as a way of life, the seasons calling them, the land itself familiar in every direction.",
     "date": "2026-05-15"
   },
   {
@@ -2056,7 +2276,7 @@
       "symbol",
       "Cayuga"
     ],
-    "story": "The turtle holds the world on its back. In Haudenosaunee creation story, Turtle Island is where Sky Woman landed, where she spread the earth, where everything began. This turtle is drawn in the language of the ancient marks — form reduced to its essential geometry. A living thing and a map of the cosmos at the same time.",
+    "story": "The turtle holds the world on its back. In Haudenosaunee creation story, Turtle Island is where Sky Woman landed, where she spread the earth, where everything began. This turtle is drawn in the language of the ancient marks \u2014 form reduced to its essential geometry. A living thing and a map of the cosmos at the same time.",
     "date": "2026-05-15"
   },
   {
@@ -2072,7 +2292,7 @@
       "pre-contact",
       "community"
     ],
-    "story": "Everything comes to the river eventually. Water, fish, travelers, ceremonies, stories. The river is where nations met, where people washed and prayed. Land with a river in it is land with a relationship in it — the water connects everything along its banks into a single community.",
+    "story": "Everything comes to the river eventually. Water, fish, travelers, ceremonies, stories. The river is where nations met, where people washed and prayed. Land with a river in it is land with a relationship in it \u2014 the water connects everything along its banks into a single community.",
     "date": "2026-05-15"
   },
   {
@@ -2088,7 +2308,7 @@
       "identity",
       "Confederacy"
     ],
-    "story": "Six nations, one confederacy, one fire. This piece opens the Cayuga Language Series with a declaration of identity — not a label, not a category, but a statement of belonging to one of the oldest democratic confederacies on earth.",
+    "story": "Six nations, one confederacy, one fire. This piece opens the Cayuga Language Series with a declaration of identity \u2014 not a label, not a category, but a statement of belonging to one of the oldest democratic confederacies on earth.",
     "date": "2026-05-15"
   },
   {
@@ -2102,7 +2322,7 @@
       "greeting",
       "community"
     ],
-    "story": "The first words you learn in any language are the ones you use to meet someone. In Gayogohó:nǫ', those words carry the whole philosophy of the greeting — to acknowledge presence, to open a door. This is where language begins: in the space between two people.",
+    "story": "The first words you learn in any language are the ones you use to meet someone. In Gayogoh\u00f3:n\u01eb', those words carry the whole philosophy of the greeting \u2014 to acknowledge presence, to open a door. This is where language begins: in the space between two people.",
     "date": "2026-05-15"
   },
   {
@@ -2117,7 +2337,7 @@
       "family",
       "community"
     ],
-    "story": "In Haudenosaunee tradition, love is a community practice — expressed toward family, toward the land, toward the generations who came before and those who will come after. When you say this in Cayuga, you are speaking a language that has carried this feeling across thousands of years.",
+    "story": "In Haudenosaunee tradition, love is a community practice \u2014 expressed toward family, toward the land, toward the generations who came before and those who will come after. When you say this in Cayuga, you are speaking a language that has carried this feeling across thousands of years.",
     "date": "2026-05-15"
   },
   {
@@ -2147,7 +2367,7 @@
       "ceremony",
       "community"
     ],
-    "story": "Food is ceremony. In Haudenosaunee tradition, the Three Sisters — corn, beans, and squash — are not just crops; they are relatives who feed the people. To gather and eat together is to maintain the relationships that hold a community together.",
+    "story": "Food is ceremony. In Haudenosaunee tradition, the Three Sisters \u2014 corn, beans, and squash \u2014 are not just crops; they are relatives who feed the people. To gather and eat together is to maintain the relationships that hold a community together.",
     "date": "2026-05-15"
   },
   {
@@ -2163,7 +2383,7 @@
       "community",
       "resistance"
     ],
-    "story": "A warrior is not only a fighter. In Haudenosaunee understanding, the warrior protects — the community, the land, the language, the children, the future. You do not need a weapon to be a warrior. You need to show up.",
+    "story": "A warrior is not only a fighter. In Haudenosaunee understanding, the warrior protects \u2014 the community, the land, the language, the children, the future. You do not need a weapon to be a warrior. You need to show up.",
     "date": "2026-05-15"
   },
   {
@@ -2179,7 +2399,7 @@
       "sky",
       "land"
     ],
-    "story": "In Cayuga, gratitude for a beautiful day carries the weight of the Thanksgiving Address — the Haudenosaunee practice of giving thanks to the earth, the water, the plants, the animals, the winds, the sun, the moon, the stars. A beautiful day is a recognition of gifts.",
+    "story": "In Cayuga, gratitude for a beautiful day carries the weight of the Thanksgiving Address \u2014 the Haudenosaunee practice of giving thanks to the earth, the water, the plants, the animals, the winds, the sun, the moon, the stars. A beautiful day is a recognition of gifts.",
     "date": "2026-05-15"
   },
   {
@@ -2195,7 +2415,7 @@
       "nation",
       "name"
     ],
-    "story": "To ask someone's name is to ask who they are — their clan, their nation, their people. In Haudenosaunee tradition, names carry meaning and are given with care. This question is an offer: tell me who you are, so I can know you properly.",
+    "story": "To ask someone's name is to ask who they are \u2014 their clan, their nation, their people. In Haudenosaunee tradition, names carry meaning and are given with care. This question is an offer: tell me who you are, so I can know you properly.",
     "date": "2026-05-15"
   }
 ]
