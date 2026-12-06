@@ -52,9 +52,9 @@
     <section class="print-showcase" aria-label="Print showcase">
       <div class="container">
         <div class="showcase-tabs" role="tablist">
-          <button class="showcase-tab active" data-tab="newest" role="tab" aria-selected="true">New</button>
+          <button class="showcase-tab" data-tab="newest" role="tab" aria-selected="false">New</button>
           <button class="showcase-tab" data-tab="featured" role="tab" aria-selected="false">Featured</button>
-          <button class="showcase-tab" data-tab="best-seller" role="tab" aria-selected="false">Best Sellers</button>
+          <button class="showcase-tab active" data-tab="best-seller" role="tab" aria-selected="true">Best Sellers</button>
         </div>
         <div class="showcase-grid" id="showcase-grid"></div>
         <p class="showcase-see-all"><a href="/prints/" id="showcase-see-all-link">See all prints &rarr;</a></p>
@@ -72,7 +72,7 @@
           .then(function (r) { return r.json(); })
           .then(function (data) {
             allPrints = data;
-            renderTab('newest');
+            renderTab('best-seller');
           });
 
         tabs.forEach(function (tab) {
