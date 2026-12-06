@@ -819,6 +819,16 @@ p { max-width: 68ch; }
   margin: 1.75rem 0;
 }
 
+.size-options-label {
+  font-family: var(--font-head);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
 .btn-size {
   display: flex;
   align-items: center;
@@ -845,6 +855,12 @@ p { max-width: 68ch; }
   background: var(--border);
   color: var(--text-muted);
 }
+
+/* Stepped color progression: gold → copper → bronze → dark bronze */
+.size-options .btn-size:nth-child(1) { background: #c9a96e; }
+.size-options .btn-size:nth-child(2) { background: #b8895a; }
+.size-options .btn-size:nth-child(3) { background: #9e6b42; }
+.size-options .btn-size:nth-child(4) { background: #7d4e2d; color: #f0dfc0; }
 
 .btn-size-dim { font-size: 1rem; }
 .btn-size-price { font-size: 0.85rem; opacity: 0.8; }
