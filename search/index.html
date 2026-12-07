@@ -82,6 +82,34 @@
     }
     .no-results p { margin: 0 0 0.5rem; }
     .no-results a { color: var(--color-accent, #c8a96e); }
+    .tag-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 1rem;
+    }
+    .tag-chip {
+      background: transparent;
+      border: 1px solid #333;
+      color: #888;
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.12s, color 0.12s, border-color 0.12s;
+    }
+    .tag-chip:hover {
+      border-color: #666;
+      color: #e8e0d0;
+    }
+    .tag-chip.active {
+      background: var(--color-accent, #c8a96e);
+      border-color: var(--color-accent, #c8a96e);
+      color: #1a1109;
+    }
   </style>
 </head>
 <body>
@@ -118,6 +146,21 @@
           <button class="search-clear" id="search-clear" aria-label="Clear search">&#215;</button>
         </div>
         <p class="search-meta" id="search-meta" aria-live="polite"></p>
+        <div class="tag-chips" id="tag-chips">
+          <button class="tag-chip" data-tag="ceremony">Ceremony</button>
+          <button class="tag-chip" data-tag="warrior">Warrior</button>
+          <button class="tag-chip" data-tag="portrait">Portrait</button>
+          <button class="tag-chip" data-tag="landscape">Landscape</button>
+          <button class="tag-chip" data-tag="bird">Bird</button>
+          <button class="tag-chip" data-tag="futurism">Futurism</button>
+          <button class="tag-chip" data-tag="resistance">Resistance</button>
+          <button class="tag-chip" data-tag="woman">Woman</button>
+          <button class="tag-chip" data-tag="community">Community</button>
+          <button class="tag-chip" data-tag="political">Political</button>
+          <button class="tag-chip" data-tag="abstract">Abstract</button>
+          <button class="tag-chip" data-tag="best-seller">Best Sellers</button>
+          <button class="tag-chip" data-tag="featured">Featured</button>
+        </div>
       </div>
 
       <div class="works-grid" id="search-results"></div>
@@ -168,6 +211,8 @@
           var q = params.get("q") || "";
           if (q) {
             input.value = q;
+            clearBtn.style.display = "block";
+            syncChips(q);
             run(q);
           } else {
             meta.textContent = data.length + " prints in the catalog.";
@@ -177,7 +222,7 @@
       input.addEventListener("input", function () {
         var q = input.value.trim();
         clearBtn.style.display = q ? "block" : "none";
-        // Update URL without reloading
+        syncChips(q);
         var url = q ? ("?q=" + encodeURIComponent(q)) : window.location.pathname;
         history.replaceState(null, "", url);
         run(q);
@@ -186,10 +231,37 @@
       clearBtn.addEventListener("click", function () {
         input.value = "";
         clearBtn.style.display = "none";
+        syncChips("");
         history.replaceState(null, "", window.location.pathname);
         run("");
         input.focus();
       });
+
+      document.querySelectorAll(".tag-chip").forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var tag = chip.dataset.tag;
+          var current = input.value.trim();
+          if (current === tag) {
+            input.value = "";
+            clearBtn.style.display = "none";
+            syncChips("");
+            history.replaceState(null, "", window.location.pathname);
+            run("");
+          } else {
+            input.value = tag;
+            clearBtn.style.display = "block";
+            syncChips(tag);
+            history.replaceState(null, "", "?q=" + encodeURIComponent(tag));
+            run(tag);
+          }
+        });
+      });
+
+      function syncChips(q) {
+        document.querySelectorAll(".tag-chip").forEach(function (chip) {
+          chip.classList.toggle("active", chip.dataset.tag === q.trim());
+        });
+      }
 
       function run(q) {
         grid.innerHTML = "";
