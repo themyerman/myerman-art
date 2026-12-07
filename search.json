@@ -10,9 +10,10 @@
       "figure",
       "headdress",
       "indigenous",
-      "portrait"
+      "portrait",
+      "year-2026"
     ],
-    "date": "2026-12-06"
+    "date": "2026-11-27"
   },
   {
     "slug": "moving-on",
@@ -26,9 +27,10 @@
       "indigenous",
       "journey",
       "landscape",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-12-06"
+    "date": "2026-10-30"
   },
   {
     "slug": "prayer",
@@ -41,9 +43,10 @@
       "figure",
       "indigenous",
       "portrait",
-      "spiritual"
+      "spiritual",
+      "year-2026"
     ],
-    "date": "2026-12-06"
+    "date": "2026-11-03"
   },
   {
     "slug": "three-aunties",
@@ -58,9 +61,10 @@
       "figures",
       "indigenous",
       "landscape",
-      "women"
+      "women",
+      "year-2026"
     ],
-    "date": "2026-12-06"
+    "date": "2026-11-14"
   },
   {
     "slug": "toucans-counsel",
@@ -82,7 +86,8 @@
       "tropical",
       "warrior",
       "wisdom",
-      "animal"
+      "animal",
+      "year-2026"
     ],
     "date": "2026-10-18"
   },
@@ -102,9 +107,10 @@
       "man",
       "teal",
       "textile",
-      "traditional"
+      "traditional",
+      "year-2025"
     ],
-    "date": "2026-10-18"
+    "date": "2026-09-26"
   },
   {
     "slug": "tipi-raising",
@@ -123,7 +129,8 @@
       "plains",
       "rust",
       "teal",
-      "tipi"
+      "tipi",
+      "year-2026"
     ],
     "date": "2026-10-18"
   },
@@ -143,9 +150,10 @@
       "forest",
       "portrait",
       "wampum",
-      "warrior"
+      "warrior",
+      "year-2026"
     ],
-    "date": "2026-09-15"
+    "date": "2026-09-16"
   },
   {
     "slug": "war-captain",
@@ -164,9 +172,10 @@
       "portrait",
       "red",
       "sacrifice",
-      "warrior"
+      "warrior",
+      "year-2026"
     ],
-    "date": "2026-09-15"
+    "date": "2026-09-05"
   },
   {
     "slug": "wampum-bracelet",
@@ -184,7 +193,8 @@
       "identity",
       "pink",
       "red",
-      "wampum"
+      "wampum",
+      "year-2026"
     ],
     "date": "2026-09-15"
   },
@@ -208,9 +218,10 @@
       "red",
       "resistance",
       "skulls",
-      "teal"
+      "teal",
+      "year-2026"
     ],
-    "date": "2026-09-15"
+    "date": "2026-09-16"
   },
   {
     "slug": "energetic-crow",
@@ -233,9 +244,10 @@
       "teal",
       "wires",
       "yellow",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-09-15"
+    "date": "2026-08-24"
   },
   {
     "slug": "borealis",
@@ -256,9 +268,10 @@
       "purple",
       "sky",
       "violet",
-      "waterfall"
+      "waterfall",
+      "year-2026"
     ],
-    "date": "2026-08-01"
+    "date": "2026-07-29"
   },
   {
     "slug": "she-carries-it",
@@ -277,9 +290,10 @@
       "people",
       "portrait",
       "strength",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-07-20"
+    "date": "2026-07-04"
   },
   {
     "slug": "space-eagle",
@@ -302,9 +316,10 @@
       "spirit",
       "stars",
       "animal",
-      "thunderbird"
+      "thunderbird",
+      "year-2026"
     ],
-    "date": "2026-07-20"
+    "date": "2026-07-19"
   },
   {
     "slug": "turtle-lodge",
@@ -323,9 +338,10 @@
       "tipi",
       "turtle",
       "yellow",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-07-20"
+    "date": "2026-07-10"
   },
   {
     "slug": "buffalo-calf-road-woman",
@@ -344,9 +360,10 @@
       "people",
       "warrior",
       "woman",
-      "resistance"
+      "resistance",
+      "year-2024"
     ],
-    "date": "2026-06-25"
+    "date": "2026-06-24"
   },
   {
     "slug": "summer-meetup",
@@ -366,9 +383,10 @@
       "summer",
       "sunset",
       "tipi",
-      "wildflowers"
+      "wildflowers",
+      "year-2026"
     ],
-    "date": "2026-06-22"
+    "date": "2026-06-13"
   },
   {
     "slug": "sun-worship",
@@ -388,9 +406,10 @@
       "skirt",
       "spiritual",
       "sun",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-06-22"
+    "date": "2026-06-21"
   },
   {
     "slug": "turtles-dream",
@@ -412,9 +431,10 @@
       "medicine wheel",
       "spiritual",
       "turtle",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-06-22"
+    "date": "2026-06-21"
   },
   {
     "slug": "blooming-desert",
@@ -438,7 +458,8 @@
       "sunset",
       "wildflowers",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2025"
     ],
     "date": "2026-06-06"
   },
@@ -459,9 +480,10 @@
       "purple",
       "sky",
       "thunderbird",
-      "water"
+      "water",
+      "year-2026"
     ],
-    "date": "2026-06-05"
+    "date": "2026-05-28"
   },
   {
     "slug": "soaring-heat",
@@ -483,9 +505,10 @@
       "sunset",
       "wildlife",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2026"
     ],
-    "date": "2026-06-05"
+    "date": "2026-05-28"
   },
   {
     "slug": "resilience",
@@ -505,9 +528,10 @@
       "serious",
       "strength",
       "sunset",
-      "warrior"
+      "warrior",
+      "year-2024"
     ],
-    "date": "2026-06-05"
+    "date": "2026-05-28"
   },
   {
     "slug": "tatanka",
@@ -528,7 +552,8 @@
       "sun",
       "symbols",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2023"
     ],
     "date": "2026-05-18"
   },
@@ -549,7 +574,8 @@
       "grudge",
       "hyperrealistic",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
     "date": "2026-05-01"
   },
@@ -571,7 +597,8 @@
       "sky",
       "speed",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2023"
     ],
     "date": "2026-05-01"
   },
@@ -594,7 +621,8 @@
       "raptor",
       "sky",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2023"
     ],
     "date": "2026-05-01"
   },
@@ -615,9 +643,10 @@
       "stillness",
       "strength",
       "sun",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-05-01"
+    "date": "2026-04-26"
   },
   {
     "slug": "abstract-1",
@@ -634,9 +663,10 @@
       "composition",
       "geometric",
       "sun",
-      "tomahawk"
+      "tomahawk",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "abstract-2",
@@ -653,9 +683,10 @@
       "geometric",
       "sun",
       "tipi",
-      "tomahawk"
+      "tomahawk",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "abstract-3",
@@ -670,9 +701,10 @@
       "colorful",
       "geometric",
       "mesoamerican",
-      "vertical"
+      "vertical",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "abstract-4",
@@ -688,9 +720,10 @@
       "geometric",
       "heritage",
       "hunter",
-      "stillness"
+      "stillness",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "abstract-5",
@@ -706,9 +739,10 @@
       "colorful",
       "feather",
       "geometric",
-      "identity"
+      "identity",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "afternoon-stroll",
@@ -726,9 +760,10 @@
       "peaceful",
       "unhurried",
       "walk",
-      "walking"
+      "walking",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "ancestral-faces",
@@ -741,9 +776,10 @@
       "inheritance",
       "portrait",
       "private collection",
-      "sold"
+      "sold",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "ancestral-woman",
@@ -761,9 +797,10 @@
       "healer",
       "mother",
       "portrait",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "beauty",
@@ -782,9 +819,10 @@
       "female",
       "gold",
       "portrait",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "bless-this-lodge",
@@ -801,9 +839,10 @@
       "prayer",
       "sacred",
       "spiritual",
-      "tipi"
+      "tipi",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "blood-crow",
@@ -820,9 +859,10 @@
       "raven",
       "red",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "bride",
@@ -838,9 +878,10 @@
       "tradition",
       "wedding",
       "white",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "brother-bear-fights-too-much",
@@ -854,9 +895,10 @@
       "figure",
       "funny",
       "humor",
-      "wildlife"
+      "wildlife",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "bullseye",
@@ -873,9 +915,10 @@
       "male",
       "portrait",
       "red",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "coyote-and-raven",
@@ -890,9 +933,10 @@
       "raven",
       "story",
       "trickster",
-      "wildlife"
+      "wildlife",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "dawn-eagle",
@@ -912,9 +956,10 @@
       "sky",
       "soaring",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2025"
     ],
-    "date": "2026-04-03"
+    "date": "2026-04-19"
   },
   {
     "slug": "dawn-river-valley",
@@ -933,9 +978,10 @@
       "river",
       "sky",
       "valley",
-      "mountain"
+      "mountain",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "deer-woman",
@@ -953,9 +999,10 @@
       "spirit",
       "supernatural",
       "warning",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "defender",
@@ -976,9 +1023,10 @@
       "portrait",
       "resistance",
       "warrior",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "defending-a-way-of-life",
@@ -996,9 +1044,10 @@
       "sacred",
       "war club",
       "warrior",
-      "resistance"
+      "resistance",
+      "year-2026"
     ],
-    "date": "2026-04-17"
+    "date": "2026-04-19"
   },
   {
     "slug": "determined",
@@ -1013,9 +1062,10 @@
       "figure",
       "male",
       "portrait",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "embera-woman",
@@ -1034,9 +1084,10 @@
       "river",
       "teal",
       "tropical",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "encroachment",
@@ -1051,9 +1102,10 @@
       "dark",
       "land",
       "political",
-      "resistance"
+      "resistance",
+      "year-2024"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "fight-back",
@@ -1067,9 +1119,10 @@
       "history",
       "political",
       "residential schools",
-      "resistance"
+      "resistance",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "flatirons-and-buffalo-road",
@@ -1088,9 +1141,10 @@
       "landscape",
       "nature",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "flowing-water-soaring-birds",
@@ -1109,9 +1163,10 @@
       "river",
       "soaring",
       "water",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "fractured-native",
@@ -1129,9 +1184,10 @@
       "fragmented",
       "identity",
       "portrait",
-      "resistance"
+      "resistance",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "friends",
@@ -1142,9 +1198,10 @@
       "24×18",
       "family",
       "figures",
-      "friendship"
+      "friendship",
+      "year-2026"
     ],
-    "date": "2026-04-03"
+    "date": "2026-04-19"
   },
   {
     "slug": "fury",
@@ -1162,9 +1219,10 @@
       "rage",
       "red",
       "resistance",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-always-carry-a-tomahawk",
@@ -1184,9 +1242,10 @@
       "tomahawk",
       "tradition",
       "warrior",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-crash-landing",
@@ -1203,9 +1262,10 @@
       "sci-fi",
       "space",
       "spacecraft",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-day-of-reckoning",
@@ -1223,9 +1283,10 @@
       "reckoning",
       "sci-fi",
       "sky",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-defiant",
@@ -1243,9 +1304,10 @@
       "resistance",
       "sci-fi",
       "warrior",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-defiant-forever",
@@ -1262,9 +1324,10 @@
       "resistance",
       "sci-fi",
       "warrior",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-flyby",
@@ -1281,9 +1344,10 @@
       "sci-fi",
       "space",
       "spacecraft",
-      "speed"
+      "speed",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-future-so-bright",
@@ -1301,9 +1365,10 @@
       "optimism",
       "sci-fi",
       "space",
-      "sunglasses"
+      "sunglasses",
+      "year-2024"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-in-command",
@@ -1324,9 +1389,10 @@
       "sci-fi",
       "spacecraft",
       "warrior",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-indiginaut",
@@ -1343,9 +1409,10 @@
       "futurism",
       "sci-fi",
       "space",
-      "stars"
+      "stars",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-insight",
@@ -1363,9 +1430,10 @@
       "knowledge",
       "sci-fi",
       "vision",
-      "watching"
+      "watching",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-join-the-fleet",
@@ -1384,9 +1452,10 @@
       "sci-fi",
       "sovereignty",
       "space",
-      "spacecraft"
+      "spacecraft",
+      "year-2024"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-keep-them-flying",
@@ -1403,9 +1472,10 @@
       "language",
       "memory",
       "sci-fi",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-liftoff",
@@ -1422,9 +1492,10 @@
       "rocket",
       "sci-fi",
       "space",
-      "spacecraft"
+      "spacecraft",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-mesoamerican",
@@ -1445,9 +1516,10 @@
       "mesoamerican",
       "sci-fi",
       "technology",
-      "temple"
+      "temple",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-our-land",
@@ -1463,9 +1535,10 @@
       "political",
       "sci-fi",
       "sovereignty",
-      "territory"
+      "territory",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-sentinel",
@@ -1484,9 +1557,10 @@
       "sci-fi",
       "sentinel",
       "space",
-      "watching"
+      "watching",
+      "year-2023"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-silicon-tattoos",
@@ -1504,9 +1578,10 @@
       "sci-fi",
       "tattoo",
       "technology",
-      "tradition"
+      "tradition",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-spacewalk",
@@ -1524,9 +1599,10 @@
       "space",
       "spacewalk",
       "treaty",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-the-negotiator",
@@ -1543,9 +1619,10 @@
       "sci-fi",
       "strategy",
       "tomahawk",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "futurism-warrior-society",
@@ -1562,9 +1639,10 @@
       "sci-fi",
       "society",
       "tradition",
-      "warrior"
+      "warrior",
+      "year-2024"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "glorious-morning",
@@ -1582,9 +1660,10 @@
       "peaceful",
       "sky",
       "sunrise",
-      "tipi"
+      "tipi",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "grief",
@@ -1602,9 +1681,10 @@
       "loss",
       "portrait",
       "red",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "guardian-eagle",
@@ -1620,9 +1700,10 @@
       "sky",
       "soaring",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "haudenosaunee-turtle-with-wampum-belt",
@@ -1644,9 +1725,10 @@
       "turtle",
       "wampum",
       "wampum belt",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "hunter",
@@ -1664,9 +1746,10 @@
       "nature",
       "portrait",
       "stillness",
-      "warrior"
+      "warrior",
+      "year-2023"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "make-america-native-again",
@@ -1681,9 +1764,10 @@
       "land",
       "sovereignty",
       "horse",
-      "animal"
+      "animal",
+      "year-2023"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "march-of-the-buffalo",
@@ -1704,9 +1788,10 @@
       "recovery",
       "red",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "mmiw",
@@ -1725,9 +1810,10 @@
       "political",
       "red hand",
       "resistance",
-      "women"
+      "women",
+      "year-2025"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "moonlight-fishing",
@@ -1746,9 +1832,10 @@
       "night",
       "quiet",
       "water",
-      "woodland"
+      "woodland",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "morning-prayers",
@@ -1765,9 +1852,10 @@
       "prayer",
       "spiritual",
       "sunrise",
-      "threshold"
+      "threshold",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "mother-and-child",
@@ -1783,9 +1871,10 @@
       "female",
       "language",
       "mother",
-      "transmission"
+      "transmission",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "native-festival",
@@ -1804,9 +1893,10 @@
       "dance",
       "drum",
       "feather",
-      "festival"
+      "festival",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "night-hawk",
@@ -1823,9 +1913,10 @@
       "night",
       "sky",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "palomino",
@@ -1840,9 +1931,10 @@
       "horse",
       "palomino",
       "plains",
-      "wildlife"
+      "wildlife",
+      "year-2024"
     ],
-    "date": "2026-04-03"
+    "date": "2026-04-19"
   },
   {
     "slug": "peaceful-not-harmless",
@@ -1858,9 +1950,10 @@
       "portrait",
       "resistance",
       "warning",
-      "warrior"
+      "warrior",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "petroglyph-raven",
@@ -1878,9 +1971,10 @@
       "rock art",
       "stone",
       "symbol",
-      "animal"
+      "animal",
+      "year-2025"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "raven-with-petroglyphs-and-weapons",
@@ -1900,9 +1994,10 @@
       "tomahawk",
       "war club",
       "weapon",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "red-hand",
@@ -1918,9 +2013,10 @@
       "protest",
       "red",
       "resistance",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "resist",
@@ -1935,9 +2031,10 @@
       "protest",
       "red",
       "resistance",
-      "sovereignty"
+      "sovereignty",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "ride-hard",
@@ -1957,9 +2054,10 @@
       "rider",
       "speed",
       "warrior",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "sacred-lodge",
@@ -1975,9 +2073,10 @@
       "prayer",
       "sacred",
       "spiritual",
-      "tipi"
+      "tipi",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "soaring-thunderbird",
@@ -1997,9 +2096,10 @@
       "spirit",
       "thunderbird",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "sun-kissed-warrior",
@@ -2017,9 +2117,10 @@
       "protection",
       "ready",
       "sun",
-      "warrior"
+      "warrior",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "sun-lodge",
@@ -2035,9 +2136,10 @@
       "prayer",
       "sacred",
       "smoke hole",
-      "sun"
+      "sun",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "sun-over-tipis",
@@ -2056,9 +2158,10 @@
       "shelter",
       "sun",
       "tipi",
-      "tipis"
+      "tipis",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "sunrise",
@@ -2075,9 +2178,10 @@
       "nature",
       "red",
       "sky",
-      "sunrise"
+      "sunrise",
+      "year-2026"
     ],
-    "date": "2026-04-03"
+    "date": "2026-04-19"
   },
   {
     "slug": "superb-owl",
@@ -2093,9 +2197,10 @@
       "sports",
       "superb",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "there-are-two-wolves-inside-you",
@@ -2114,9 +2219,10 @@
       "two",
       "wolf",
       "wolves",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "thirteen-moon-turtle",
@@ -2134,9 +2240,10 @@
       "thirteen",
       "time",
       "turtle",
-      "animal"
+      "animal",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "three-buffalo",
@@ -2160,9 +2267,10 @@
       "stars",
       "three",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "three-crows-in-winter",
@@ -2177,9 +2285,10 @@
       "snow",
       "wildlife",
       "winter",
-      "animal"
+      "animal",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "three-sachems",
@@ -2192,9 +2301,10 @@
       "leadership",
       "private collection",
       "sachems",
-      "sold"
+      "sold",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "thunderbird",
@@ -2212,9 +2322,10 @@
       "soaring",
       "spirit",
       "thunderbird",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "thunderbird-lodge",
@@ -2229,9 +2340,10 @@
       "protection",
       "rain",
       "sacred",
-      "thunderbird"
+      "thunderbird",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "thunderbird-petroglyph",
@@ -2247,9 +2359,10 @@
       "petroglyph",
       "stone",
       "symbol",
-      "thunderbird"
+      "thunderbird",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "tomahawk-crow",
@@ -2264,9 +2377,10 @@
       "tomahawk",
       "weapon",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "uncle",
@@ -2281,9 +2395,10 @@
       "private collection",
       "sold",
       "tradition",
-      "uncle"
+      "uncle",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "undefeated",
@@ -2299,9 +2414,10 @@
       "resistance",
       "strength",
       "survival",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "walk-in-the-woods",
@@ -2321,9 +2437,10 @@
       "trees",
       "walk",
       "walking",
-      "woods"
+      "woods",
+      "year-2025"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "warclub-tomahawk",
@@ -2339,9 +2456,10 @@
       "tomahawk",
       "tradition",
       "war club",
-      "weapon"
+      "weapon",
+      "year-2026"
     ],
-    "date": "2026-04-18"
+    "date": "2026-04-19"
   },
   {
     "slug": "we-are-all-connected",
@@ -2365,9 +2483,10 @@
       "watershed",
       "animal",
       "landscape",
-      "woman"
+      "woman",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "we-gonna-tread",
@@ -2382,9 +2501,10 @@
       "sovereignty",
       "turtle",
       "animal",
-      "best-seller"
+      "best-seller",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "white-buffalo",
@@ -2407,9 +2527,10 @@
       "white",
       "white buffalo",
       "animal",
-      "mountain"
+      "mountain",
+      "year-2024"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "wise-old-owl",
@@ -2425,9 +2546,10 @@
       "owl",
       "wildlife",
       "wisdom",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "wolf-singing",
@@ -2445,9 +2567,10 @@
       "voice",
       "wildlife",
       "wolf",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-04-16"
+    "date": "2026-04-19"
   },
   {
     "slug": "year-of-the-horse",
@@ -2464,9 +2587,10 @@
       "motion",
       "plains",
       "wildlife",
-      "year"
+      "year",
+      "year-2026"
     ],
-    "date": "2026-04-02"
+    "date": "2026-04-19"
   },
   {
     "slug": "abstract-6",
@@ -2483,9 +2607,10 @@
       "glyph",
       "series",
       "buffalo",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-05-03"
   },
   {
     "slug": "abstract-7",
@@ -2504,9 +2629,10 @@
       "leaf",
       "seasons",
       "sleep",
-      "sun"
+      "sun",
+      "year-2025"
     ],
-    "date": "2026-04-25"
+    "date": "2025-08-27"
   },
   {
     "slug": "abstract-8",
@@ -2525,9 +2651,10 @@
       "prayer",
       "ritual",
       "sun",
-      "tipi"
+      "tipi",
+      "year-2024"
     ],
-    "date": "2026-04-25"
+    "date": "2024-05-17"
   },
   {
     "slug": "ancestors",
@@ -2549,9 +2676,10 @@
       "native",
       "reflection",
       "regalia",
-      "mountain"
+      "mountain",
+      "year-2024"
     ],
-    "date": "2026-04-25"
+    "date": "2024-02-24"
   },
   {
     "slug": "ancestors-point-the-way",
@@ -2572,9 +2700,10 @@
       "spiritual",
       "wisdom",
       "buffalo",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-04-18"
   },
   {
     "slug": "buffalo-dream",
@@ -2592,9 +2721,10 @@
       "landscape",
       "spiritual",
       "vision",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-06-26"
   },
   {
     "slug": "canyon-sunrise",
@@ -2612,9 +2742,10 @@
       "red rock",
       "southwest",
       "sunrise",
-      "mountain"
+      "mountain",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-07-11"
   },
   {
     "slug": "curious-cubs",
@@ -2633,9 +2764,10 @@
       "nature",
       "wildlife",
       "wonder",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-12-18"
   },
   {
     "slug": "floating",
@@ -2651,9 +2783,10 @@
       "serene",
       "sky",
       "spiritual",
-      "water"
+      "water",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-01-31"
   },
   {
     "slug": "futurism-on-patrol",
@@ -2671,9 +2804,10 @@
       "protection",
       "sci-fi",
       "warrior",
-      "woman"
+      "woman",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-10-08"
   },
   {
     "slug": "futurism-ready-to-go",
@@ -2690,7 +2824,8 @@
       "sci-fi",
       "tomorrow",
       "tradition",
-      "warrior"
+      "warrior",
+      "year-2024"
     ],
     "date": "2026-04-22"
   },
@@ -2711,7 +2846,8 @@
       "strength",
       "warrior",
       "weapon",
-      "woman"
+      "woman",
+      "year-2024"
     ],
     "date": "2026-04-22"
   },
@@ -2732,9 +2868,10 @@
       "space",
       "stars",
       "universe",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-06-26"
   },
   {
     "slug": "gathering-of-clans",
@@ -2750,9 +2887,10 @@
       "gathering",
       "nations",
       "plains",
-      "sovereignty"
+      "sovereignty",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-11-19"
   },
   {
     "slug": "joy",
@@ -2770,9 +2908,10 @@
       "joy",
       "portrait",
       "survival",
-      "woman"
+      "woman",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-07-18"
   },
   {
     "slug": "medicine-wheel-crow",
@@ -2789,9 +2928,10 @@
       "red",
       "sacred",
       "spiritual",
-      "animal"
+      "animal",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-07-07"
   },
   {
     "slug": "petroglyph-hunter",
@@ -2824,9 +2964,10 @@
       "reckoning",
       "resistance",
       "sovereignty",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-03-04"
   },
   {
     "slug": "the-nesting-place",
@@ -2845,9 +2986,10 @@
       "nest",
       "protection",
       "wildlife",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-10-27"
   },
   {
     "slug": "three-sister-wolves",
@@ -2866,9 +3008,10 @@
       "wildlife",
       "wolf",
       "wolves",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-04-22"
+    "date": "2024-12-20"
   },
   {
     "slug": "timeless-vigil",
@@ -2888,9 +3031,10 @@
       "time",
       "vigil",
       "watching",
-      "wisdom"
+      "wisdom",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-06-18"
   },
   {
     "slug": "resist-yesterday-today-tomorrow",
@@ -2905,9 +3049,10 @@
       "reckoning",
       "resistance",
       "sovereignty",
-      "warrior"
+      "warrior",
+      "year-2025"
     ],
-    "date": "2026-04-22"
+    "date": "2025-05-05"
   },
   {
     "slug": "american-horse",
@@ -2928,9 +3073,10 @@
       "portrait",
       "red",
       "sovereignty",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-18"
   },
   {
     "slug": "free-to-roam",
@@ -2950,9 +3096,10 @@
       "sun",
       "wolf",
       "wolves",
-      "animal"
+      "animal",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-11"
   },
   {
     "slug": "homeland",
@@ -2971,9 +3118,10 @@
       "plains",
       "relational",
       "sky",
-      "territory"
+      "territory",
+      "year-2026"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-10"
   },
   {
     "slug": "on-the-move",
@@ -2991,9 +3139,10 @@
       "movement",
       "plains",
       "rider",
-      "riders"
+      "riders",
+      "year-2026"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-11"
   },
   {
     "slug": "petroglyph-turtle",
@@ -3014,9 +3163,10 @@
       "turtle",
       "wildlife",
       "animal",
-      "cayuga"
+      "cayuga",
+      "year-2026"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-11"
   },
   {
     "slug": "to-the-river",
@@ -3035,9 +3185,10 @@
       "water",
       "buffalo",
       "mountain",
-      "animal"
+      "animal",
+      "year-2026"
     ],
-    "date": "2026-05-15"
+    "date": "2026-05-10"
   },
   {
     "slug": "cayuga-i-am-six-nations",
@@ -3051,9 +3202,10 @@
       "Six Nations",
       "identity",
       "language",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-04"
   },
   {
     "slug": "cayuga-hello-how-are-you",
@@ -3065,9 +3217,10 @@
       "community",
       "greeting",
       "language",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-02"
   },
   {
     "slug": "cayuga-i-love-you",
@@ -3080,9 +3233,10 @@
       "family",
       "language",
       "love",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-11"
   },
   {
     "slug": "cayuga-i-understand",
@@ -3094,9 +3248,10 @@
       "language",
       "listening",
       "presence",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-10"
   },
   {
     "slug": "cayuga-lets-eat",
@@ -3110,9 +3265,10 @@
       "community",
       "food",
       "language",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-12"
   },
   {
     "slug": "cayuga-we-are-all-warriors",
@@ -3125,9 +3281,10 @@
       "protection",
       "resistance",
       "warrior",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-08"
   },
   {
     "slug": "cayuga-what-a-beautiful-day",
@@ -3141,9 +3298,10 @@
       "land",
       "language",
       "sky",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-05"
   },
   {
     "slug": "cayuga-what-is-your-name",
@@ -3157,9 +3315,10 @@
       "language",
       "name",
       "nation",
-      "cayuga"
+      "cayuga",
+      "year-2024"
     ],
-    "date": "2026-05-15"
+    "date": "2024-07-05"
   },
   {
     "slug": "fuck-ice",
@@ -3175,8 +3334,9 @@
       "immigration",
       "political",
       "protest",
-      "resistance"
+      "resistance",
+      "year-2026"
     ],
-    "date": "2026-01-01"
+    "date": "2026-04-19"
   }
 ]
