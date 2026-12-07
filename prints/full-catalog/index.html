@@ -46,7 +46,7 @@
     <div class="container">
       <header class="page-header">
         <h1>Full Catalog</h1>
-        <p>The complete body of work — over 140 pieces. All prints $30.</p>
+        <p>The complete body of work — over 140 pieces. All prints start at $30.</p>
         <p><a href="/prints/">&larr; Back to Prints</a></p>
       </header>
     </div>
@@ -81,12 +81,15 @@
     ];
     var SOLD_SLUGS = ['ancestral-faces','three-sachems','uncle'];
 
+    var sortNewest = new URLSearchParams(window.location.search).get('sort') === 'newest';
+
     fetch('/search.json')
       .then(function (r) { return r.json(); })
       .then(function (data) {
-        var sorted = data.slice().sort(function (a, b) {
-          return a.title.localeCompare(b.title);
-        });
+        var sorted = data.slice().sort(sortNewest
+          ? function (a, b) { return (b.date || '').localeCompare(a.date || ''); }
+          : function (a, b) { return a.title.localeCompare(b.title); }
+        );
         var grid = document.getElementById('grid-all');
         grid.innerHTML = sorted.map(function (p) {
           var isGift = GIFT_SLUGS.indexOf(p.slug) !== -1;
