@@ -25,7 +25,8 @@
       "horse",
       "indigenous",
       "journey",
-      "landscape"
+      "landscape",
+      "animal"
     ],
     "date": "2026-12-06"
   },
@@ -80,7 +81,8 @@
       "toucan",
       "tropical",
       "warrior",
-      "wisdom"
+      "wisdom",
+      "animal"
     ],
     "date": "2026-10-18"
   },
@@ -231,7 +233,8 @@
       "symbols",
       "teal",
       "wires",
-      "yellow"
+      "yellow",
+      "animal"
     ],
     "date": "2026-09-15"
   },
@@ -298,7 +301,8 @@
       "sky",
       "space",
       "spirit",
-      "stars"
+      "stars",
+      "animal"
     ],
     "date": "2026-07-20"
   },
@@ -318,7 +322,8 @@
       "sun",
       "tipi",
       "turtle",
-      "yellow"
+      "yellow",
+      "animal"
     ],
     "date": "2026-07-20"
   },
@@ -338,7 +343,8 @@
       "horse",
       "people",
       "warrior",
-      "woman"
+      "woman",
+      "animal"
     ],
     "date": "2026-06-25"
   },
@@ -405,7 +411,8 @@
       "four directions",
       "medicine wheel",
       "spiritual",
-      "turtle"
+      "turtle",
+      "animal"
     ],
     "date": "2026-06-22"
   },
@@ -429,7 +436,8 @@
       "orange",
       "purple",
       "sunset",
-      "wildflowers"
+      "wildflowers",
+      "animal"
     ],
     "date": "2026-06-06"
   },
@@ -474,7 +482,8 @@
       "sky",
       "soaring",
       "sunset",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-06-05"
   },
@@ -518,7 +527,8 @@
       "prairie",
       "sun",
       "symbols",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-05-18"
   },
@@ -538,7 +548,8 @@
       "feathers",
       "grudge",
       "hyperrealistic",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-05-01"
   },
@@ -559,7 +570,8 @@
       "raptor",
       "sky",
       "speed",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-05-01"
   },
@@ -581,7 +593,8 @@
       "orange",
       "raptor",
       "sky",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-05-01"
   },
@@ -621,7 +634,8 @@
       "composition",
       "geometric",
       "sun",
-      "tomahawk"
+      "tomahawk",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -640,7 +654,8 @@
       "geometric",
       "sun",
       "tipi",
-      "tomahawk"
+      "tomahawk",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -807,7 +822,8 @@
       "dark",
       "raven",
       "red",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -898,7 +914,8 @@
       "morning",
       "sky",
       "soaring",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-03"
   },
@@ -939,7 +956,8 @@
       "spirit",
       "supernatural",
       "warning",
-      "woman"
+      "woman",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -1073,7 +1091,8 @@
       "flatirons",
       "landscape",
       "mountains",
-      "nature"
+      "nature",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1093,7 +1112,8 @@
       "nature",
       "river",
       "soaring",
-      "water"
+      "water",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1596,7 +1616,8 @@
       "protection",
       "sky",
       "soaring",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1619,7 +1640,8 @@
       "tradition",
       "turtle",
       "wampum",
-      "wampum belt"
+      "wampum belt",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1677,7 +1699,8 @@
       "landscape",
       "plains",
       "recovery",
-      "red"
+      "red",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -1796,7 +1819,8 @@
       "hawk",
       "night",
       "sky",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1850,7 +1874,8 @@
       "raven",
       "rock art",
       "stone",
-      "symbol"
+      "symbol",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1871,7 +1896,8 @@
       "rock art",
       "tomahawk",
       "war club",
-      "weapon"
+      "weapon",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -1927,7 +1953,8 @@
       "plains",
       "rider",
       "speed",
-      "warrior"
+      "warrior",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -1966,7 +1993,8 @@
       "soaring",
       "spirit",
       "thunderbird",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -2061,7 +2089,8 @@
       "owl",
       "sports",
       "superb",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -2081,7 +2110,8 @@
       "teaching",
       "two",
       "wolf",
-      "wolves"
+      "wolves",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -2100,7 +2130,8 @@
       "symbol",
       "thirteen",
       "time",
-      "turtle"
+      "turtle",
+      "animal"
     ],
     "date": "2026-04-18"
   },
@@ -2124,7 +2155,8 @@
       "night sky",
       "plains",
       "stars",
-      "three"
+      "three",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -2140,7 +2172,8 @@
       "crow",
       "snow",
       "wildlife",
-      "winter"
+      "winter",
+      "animal"
     ],
     "date": "2026-04-18"
   },
@@ -2174,7 +2207,8 @@
       "red",
       "soaring",
       "spirit",
-      "thunderbird"
+      "thunderbird",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -2225,7 +2259,8 @@
       "dark",
       "tomahawk",
       "weapon",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -2324,7 +2359,8 @@
       "mycelium",
       "mycorrhizal",
       "nature",
-      "watershed"
+      "watershed",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -2363,7 +2399,8 @@
       "rare",
       "sacred",
       "white",
-      "white buffalo"
+      "white buffalo",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -2380,7 +2417,8 @@
       "elder",
       "owl",
       "wildlife",
-      "wisdom"
+      "wisdom",
+      "animal"
     ],
     "date": "2026-04-02"
   },
@@ -2399,7 +2437,8 @@
       "social",
       "voice",
       "wildlife",
-      "wolf"
+      "wolf",
+      "animal"
     ],
     "date": "2026-04-16"
   },
@@ -2541,7 +2580,8 @@
       "dream",
       "landscape",
       "spiritual",
-      "vision"
+      "vision",
+      "animal"
     ],
     "date": "2026-04-22"
   },
@@ -2580,7 +2620,8 @@
       "forest",
       "nature",
       "wildlife",
-      "wonder"
+      "wonder",
+      "animal"
     ],
     "date": "2026-04-22"
   },
@@ -2732,7 +2773,8 @@
       "medicine wheel",
       "red",
       "sacred",
-      "spiritual"
+      "spiritual",
+      "animal"
     ],
     "date": "2026-04-22"
   },
@@ -2787,7 +2829,8 @@
       "nature",
       "nest",
       "protection",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-04-22"
   },
@@ -2807,7 +2850,8 @@
       "three",
       "wildlife",
       "wolf",
-      "wolves"
+      "wolves",
+      "animal"
     ],
     "date": "2026-04-22"
   },
@@ -2869,7 +2913,8 @@
       "portrait",
       "red",
       "sovereignty",
-      "warrior"
+      "warrior",
+      "animal"
     ],
     "date": "2026-05-15"
   },
@@ -2890,7 +2935,8 @@
       "story",
       "sun",
       "wolf",
-      "wolves"
+      "wolves",
+      "animal"
     ],
     "date": "2026-05-15"
   },
@@ -2912,7 +2958,8 @@
       "plains",
       "relational",
       "sky",
-      "territory"
+      "territory",
+      "animal"
     ],
     "date": "2026-05-15"
   },
@@ -2933,7 +2980,8 @@
       "movement",
       "plains",
       "rider",
-      "riders"
+      "riders",
+      "animal"
     ],
     "date": "2026-05-15"
   },
@@ -2954,7 +3002,8 @@
       "rock art",
       "symbol",
       "turtle",
-      "wildlife"
+      "wildlife",
+      "animal"
     ],
     "date": "2026-05-15"
   },
