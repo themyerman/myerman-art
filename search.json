@@ -302,7 +302,8 @@
       "space",
       "spirit",
       "stars",
-      "animal"
+      "animal",
+      "mountain"
     ],
     "date": "2026-07-20"
   },
@@ -436,7 +437,8 @@
       "purple",
       "sunset",
       "wildflowers",
-      "animal"
+      "animal",
+      "mountain"
     ],
     "date": "2026-06-06"
   },
@@ -451,14 +453,14 @@
       "impressionistic",
       "landscape",
       "moon",
-      "mountains",
       "nature",
       "night",
       "orange",
       "purple",
       "sky",
       "thunderbird",
-      "water"
+      "water",
+      "mountain"
     ],
     "date": "2026-06-05"
   },
@@ -474,7 +476,6 @@
       "hawk",
       "heat",
       "landscape",
-      "mountains",
       "nature",
       "orange",
       "silhouette",
@@ -482,7 +483,8 @@
       "soaring",
       "sunset",
       "wildlife",
-      "animal"
+      "animal",
+      "mountain"
     ],
     "date": "2026-06-05"
   },
@@ -928,11 +930,11 @@
       "landscape",
       "light",
       "morning",
-      "mountains",
       "nature",
       "river",
       "sky",
-      "valley"
+      "valley",
+      "mountain"
     ],
     "date": "2026-04-16"
   },
@@ -1084,9 +1086,9 @@
       "buffalo",
       "flatirons",
       "landscape",
-      "mountains",
       "nature",
-      "animal"
+      "animal",
+      "mountain"
     ],
     "date": "2026-04-02"
   },
@@ -2160,7 +2162,8 @@
       "plains",
       "stars",
       "three",
-      "animal"
+      "animal",
+      "mountain"
     ],
     "date": "2026-04-16"
   },
@@ -2543,10 +2546,10 @@
       "land",
       "loss",
       "memory",
-      "mountains",
       "native",
       "reflection",
-      "regalia"
+      "regalia",
+      "mountain"
     ],
     "date": "2026-04-25"
   },
@@ -2606,7 +2609,8 @@
       "red",
       "red rock",
       "southwest",
-      "sunrise"
+      "sunrise",
+      "mountain"
     ],
     "date": "2026-04-22"
   },
