@@ -98,7 +98,6 @@
       "ceremony",
       "figure",
       "man",
-      "portrait",
       "teal",
       "textile",
       "traditional"
@@ -540,7 +539,6 @@
       "feathers",
       "grudge",
       "hyperrealistic",
-      "portrait",
       "wildlife"
     ],
     "date": "2026-05-01"
@@ -559,7 +557,6 @@
       "flight",
       "hyperrealistic",
       "merlin",
-      "portrait",
       "raptor",
       "sky",
       "speed",
@@ -583,7 +580,6 @@
       "hawk",
       "hyperrealistic",
       "orange",
-      "portrait",
       "raptor",
       "sky",
       "wildlife"
@@ -846,7 +842,6 @@
       "figure",
       "funny",
       "humor",
-      "portrait",
       "wildlife"
     ],
     "date": "2026-04-18"
@@ -1133,8 +1128,7 @@
       "community",
       "family",
       "figures",
-      "friendship",
-      "portrait"
+      "friendship"
     ],
     "date": "2026-04-03"
   },
@@ -2387,7 +2381,6 @@
       "brown",
       "elder",
       "owl",
-      "portrait",
       "wildlife",
       "wisdom"
     ],
