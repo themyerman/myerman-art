@@ -2969,8 +2969,7 @@
       "plains",
       "relational",
       "sky",
-      "territory",
-      "animal"
+      "territory"
     ],
     "date": "2026-05-15"
   },
@@ -2991,8 +2990,7 @@
       "movement",
       "plains",
       "rider",
-      "riders",
-      "animal"
+      "riders"
     ],
     "date": "2026-05-15"
   },
