@@ -216,7 +216,7 @@
       fetch("/search.json")
         .then(function (r) { return r.json(); })
         .then(function (json) {
-          data = json;
+          data = json.filter(function (p) { return p.status !== 'inactive'; });
           // If page loaded with ?q= in URL, run immediately
           var params = new URLSearchParams(window.location.search);
           var q = params.get("q") || "";

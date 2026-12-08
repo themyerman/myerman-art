@@ -73,7 +73,7 @@
         fetch('/search.json')
           .then(function (r) { return r.json(); })
           .then(function (data) {
-            allPrints = data;
+            allPrints = data.filter(function (p) { return p.status !== 'inactive'; });
             renderTab('best-seller');
           });
 

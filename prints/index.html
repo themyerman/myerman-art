@@ -233,6 +233,7 @@
     fetch('/search.json')
       .then(function (r) { return r.json(); })
       .then(function (data) {
+        data = data.filter(function (p) { return p.status !== 'inactive'; });
         var newestGrid = document.getElementById('grid-newest');
         if (newestGrid) {
           var newest = data
