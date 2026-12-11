@@ -3165,7 +3165,6 @@
       "18\u00d718",
       "24\u00d724",
       "ancestors",
-      "ceremony",
       "dark",
       "featured",
       "figure",
@@ -3175,7 +3174,8 @@
       "vigil",
       "watching",
       "wisdom",
-      "year-2025"
+      "year-2025",
+      "portrait"
     ],
     "date": "2025-06-18",
     "status": "active"
