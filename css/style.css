@@ -85,8 +85,8 @@ p { max-width: 68ch; }
   padding-inline: var(--gutter);
 }
 
-.section    { padding-block: clamp(3.5rem, 8vw, 6rem); }
-.section-sm { padding-block: clamp(2rem, 5vw, 3.5rem); }
+.section    { padding-block: clamp(2rem, 4vw, 3rem); }
+.section-sm { padding-block: clamp(1rem, 2.5vw, 2rem); }
 
 .section-heading { margin-bottom: 2rem; }
 
