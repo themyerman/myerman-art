@@ -17,7 +17,6 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
-  <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZTXD2V13JR"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -45,7 +44,7 @@
   <main>
     <div class="container">
       <header class="page-header">
-        <p class="page-header-breadcrumb"><a href="/prints/">&#8592; All prints</a></p>
+        <p class="page-header-breadcrumb"><a href="/prints/">← All prints</a></p>
         <h1>Cayuga Language Series</h1>
         <p>Gayogohó:nǫ' — the Cayuga language — is one of the six languages of the Hodinǫ̱hsǫ́:nih Confederacy. Like all Indigenous languages, it carries knowledge that exists nowhere else: ways of naming relationships, land, time, and spirit that have no equivalents in English. And like all Indigenous languages, it has survived extraordinary efforts to silence it.</p>
         <p>These eight pieces put the language into conversation. Each figure speaks directly — a speech bubble carrying the words as living language, not artifact. Not a lesson. Not a museum display. A person, talking to you.</p>
@@ -55,96 +54,7 @@
 
     <div class="container">
       <section class="prints-section">
-        <div class="prints-grid">
-          <a href="/prints/cayuga-i-am-six-nations/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-i-am-six-nations/cayuga-i-am-six-nations-thumb.jpg"
-                alt="I Am Six Nations — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">I Am Six Nations</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-hello-how-are-you/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-hello-how-are-you/cayuga-hello-how-are-you-thumb.jpg"
-                alt="Hello, How Are You? — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">Hello, How Are You?</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-i-love-you/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-i-love-you/cayuga-i-love-you-thumb.jpg"
-                alt="I Love You — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">I Love You</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-i-understand/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-i-understand/cayuga-i-understand-thumb.jpg"
-                alt="I Understand — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">I Understand</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-lets-eat/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-lets-eat/cayuga-lets-eat-thumb.jpg"
-                alt="Let's Eat — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">Let's Eat</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-we-are-all-warriors/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-we-are-all-warriors/cayuga-we-are-all-warriors-thumb.jpg"
-                alt="We Are All Warriors — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">We Are All Warriors</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-what-a-beautiful-day/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-what-a-beautiful-day/cayuga-what-a-beautiful-day-thumb.jpg"
-                alt="What a Beautiful Day — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">What a Beautiful Day</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-          <a href="/prints/cayuga-what-is-your-name/" class="work-card">
-            <div class="work-card-image">
-              <img src="/prints/cayuga-what-is-your-name/cayuga-what-is-your-name-thumb.jpg"
-                alt="What Is Your Name? — Cayuga Language Series by Tom Myer"
-                width="480" height="480" loading="lazy">
-            </div>
-            <div class="work-card-body">
-              <h3 class="work-card-title">What Is Your Name?</h3>
-              <span class="work-card-link">View &#8594;</span>
-            </div>
-          </a>
-        </div>
+        <div class="prints-grid" id="grid-cayuga"></div>
       </section>
     </div>
   </main>
@@ -163,6 +73,33 @@
       </div>
     </div>
   </footer>
+
   <script src="/js/cart.js"></script>
+  <script>
+  (function () {
+    fetch('/search.json')
+      .then(function (r) { return r.json(); })
+      .then(function (data) {
+        var prints = data.filter(function (p) {
+          return p.status !== 'inactive' && p.slug.indexOf('cayuga-') === 0;
+        });
+        prints.sort(function (a, b) { return a.title.localeCompare(b.title); });
+        var grid = document.getElementById('grid-cayuga');
+        grid.innerHTML = prints.map(function (p) {
+          return '<a href="/prints/' + p.slug + '/" class="work-card">'
+            + '<div class="work-card-image">'
+            + '<img src="/prints/' + p.slug + '/' + p.slug + '-thumb.jpg"'
+            + ' alt="' + p.title + ' — digital artwork by Tom Myer"'
+            + ' width="480" height="480" loading="lazy">'
+            + '</div>'
+            + '<div class="work-card-body">'
+            + '<h3 class="work-card-title">' + p.title + '</h3>'
+            + '<span class="work-card-link">View →</span>'
+            + '</div>'
+            + '</a>';
+        }).join('');
+      });
+  }());
+  </script>
 </body>
 </html>
