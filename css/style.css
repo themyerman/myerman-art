@@ -1241,6 +1241,9 @@ p { max-width: 68ch; }
 
 .perks-intro h2 { margin-bottom: 0.75rem; }
 
+.patreon-recent-posts { margin-top: 1.25rem; }
+.patreon-recent-posts h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+
 .patreon-posts {
   list-style: none;
   padding: 0;
