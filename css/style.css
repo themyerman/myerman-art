@@ -1292,6 +1292,10 @@ p { max-width: 68ch; }
 
 .timelapse-card:hover img { opacity: 1; }
 
+.post-deco-grid {
+  grid-template-columns: repeat(2, 1fr) !important;
+}
+
 .post-deco-thumb {
   width: 100%;
   height: 160px;
