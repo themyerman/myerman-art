@@ -51,63 +51,8 @@
       </header>
     </div>
 
-    <!-- ── Newest ────────────────────────────────────────── -->
     <div class="container">
-      <section class="prints-section" aria-labelledby="section-newest">
-        <h2 class="prints-section-heading" id="section-newest">New Work</h2>
-        <p class="prints-section-desc">The latest pieces, fresh off the canvas.</p>
-        <div class="prints-grid" id="grid-newest"></div>
-        <p class="section-see-all"><a href="/prints/full-catalog/?sort=newest">See all prints &rarr;</a></p>
-      </section>
-    </div>
-
-    <!-- ── Featured ──────────────────────────────────────── -->
-    <div class="container">
-      <section class="prints-section" aria-labelledby="section-featured">
-        <h2 class="prints-section-heading" id="section-featured">Featured</h2>
-        <p class="prints-section-desc">Standout pieces from across the catalog.</p>
-        <div class="prints-grid" id="grid-featured"></div>
-        <p class="section-see-all"><a href="/search/?q=featured">See all featured &rarr;</a></p>
-      </section>
-    </div>
-
-    <!-- ── Best Sellers ──────────────────────────────────── -->
-    <div class="container">
-      <section class="prints-section" aria-labelledby="section-best-sellers">
-        <h2 class="prints-section-heading" id="section-best-sellers">Best Sellers</h2>
-        <p class="prints-section-desc">The prints people come back for, again and again.</p>
-        <div class="prints-grid" id="grid-best-sellers"></div>
-        <p class="section-see-all"><a href="/prints/best-sellers/">See all &rarr;</a></p>
-      </section>
-    </div>
-
-    <!-- ── Indigenous Futurism ─────────────────────────────── -->
-    <div class="container">
-      <section class="prints-section" aria-labelledby="section-futurism">
-        <h2 class="prints-section-heading" id="section-futurism">Indigenous Futurism</h2>
-        <p class="prints-section-desc">Warriors, astronauts, and visionaries — a future where we never stopped existing.</p>
-        <div class="prints-grid" id="grid-futurism"></div>
-        <p class="section-see-all"><a href="/prints/futurism/">See all &rarr;</a></p>
-      </section>
-    </div>
-
-    <!-- ── Cayuga Language Series ───────────────────────────── -->
-    <div class="container">
-      <section class="prints-section" aria-labelledby="section-cayuga">
-        <h2 class="prints-section-heading" id="section-cayuga">Cayuga Language Series</h2>
-        <p class="prints-section-desc">Eight works bringing the Gayogohó:nǫ' language into living conversation. Offered freely — not for sale.</p>
-        <div class="prints-grid" id="grid-cayuga-language"></div>
-        <p class="section-see-all"><a href="/prints/cayuga-language/">See all 8 works &rarr;</a></p>
-      </section>
-    </div>
-
-    <!-- ── Full Catalog ──────────────────────────────────── -->
-    <div class="container">
-      <section class="prints-section" aria-labelledby="section-archive">
-        <h2 class="prints-section-heading" id="section-archive">Full Catalog</h2>
-        <p class="prints-section-desc">Over 140 pieces — the complete body of work.</p>
-        <p class="section-see-all"><a href="/prints/full-catalog/">Browse the full catalog &rarr;</a></p>
-      </section>
+      <div class="prints-grid" id="grid-all"></div>
     </div>
 
   </main>
@@ -130,131 +75,27 @@
   <script src="/js/cart.js"></script>
   <script>
   (function () {
-    var SECTIONS = [
-      {
-        id: 'best-sellers',
-        prints: [
-          {s:'blood-crow',t:'Blood Crow'},
-          {s:'dawn-eagle',t:'Dawn Eagle'},
-          {s:'determined',t:'Determined'},
-          {s:'encroachment',t:'Encroachment'},
-          {s:'flatirons-and-buffalo-road',t:'Flatirons and Buffalo Road'},
-          {s:'grief',t:'Grief'},
-          {s:'haudenosaunee-turtle-with-wampum-belt',t:'Haudenosaunee Turtle with Wampum Belt'},
-          {s:'make-america-native-again',t:'Make America Native Again'},
-          {s:'moonlight-fishing',t:'Moonlight Fishing'},
-          {s:'night-hawk',t:'Night Hawk'},
-          {s:'petroglyph-raven',t:'Petroglyph Raven'},
-          {s:'ride-hard',t:'Ride Hard'},
-          {s:'soaring-thunderbird',t:'Soaring Thunderbird'},
-          {s:'superb-owl',t:'Superb Owl'},
-          {s:'we-gonna-tread',t:'We Gonna Tread'},
-          {s:'year-of-the-horse',t:'Year of the Horse'},
-          {s:'flowing-water-soaring-birds',t:'Flowing Water Soaring Birds'},
-          {s:'american-horse',t:'American Horse'},
-          {s:'on-the-move',t:'On the Move'}
-        ]
-      },
-      {
-        id: 'futurism',
-        prints: [
-          {s:'futurism-always-carry-a-tomahawk',t:'Futurism: Always Carry a Tomahawk'},
-          {s:'futurism-crash-landing',t:'Futurism: Crash Landing'},
-          {s:'futurism-day-of-reckoning',t:'Futurism: Day of Reckoning'},
-          {s:'futurism-defiant',t:'Futurism: Defiant'},
-          {s:'futurism-defiant-forever',t:'Futurism: Defiant Forever'},
-          {s:'futurism-flyby',t:'Futurism: Flyby'},
-          {s:'futurism-future-so-bright',t:'Futurism: Future So Bright'},
-          {s:'futurism-in-command',t:'Futurism: In Command'},
-          {s:'futurism-indiginaut',t:'Futurism: Indiginaut'},
-          {s:'futurism-insight',t:'Futurism: Insight'},
-          {s:'futurism-join-the-fleet',t:'Futurism: Join the Fleet'},
-          {s:'futurism-keep-them-flying',t:'Futurism: Keep Them Flying'},
-          {s:'futurism-liftoff',t:'Futurism: Liftoff'},
-          {s:'futurism-mesoamerican',t:'Futurism: Mesoamerican'},
-          {s:'futurism-on-patrol',t:'Futurism: On Patrol'},
-          {s:'futurism-our-land',t:'Futurism: Our Land'},
-          {s:'futurism-ready-to-go',t:'Futurism: Ready to Go'},
-          {s:'futurism-sentinel',t:'Futurism: Sentinel'},
-          {s:'futurism-silicon-tattoos',t:'Futurism: Silicon Tattoos'},
-          {s:'futurism-spacewalk',t:'Futurism: Spacewalk'},
-          {s:'futurism-the-negotiator',t:'Futurism: The Negotiator'},
-          {s:'futurism-trigger-discipline',t:'Futurism: Trigger Discipline'},
-          {s:'futurism-warrior-society',t:'Futurism: Warrior Society'},
-          {s:'futurism-we-are-star-stuff',t:'Futurism: We Are Star Stuff'}
-        ]
-      },
-      {
-        id: 'cayuga-language',
-        prints: [
-          {s:'cayuga-i-am-six-nations',t:'I Am Six Nations',gift:true},
-          {s:'cayuga-hello-how-are-you',t:'Hello, How Are You?',gift:true},
-          {s:'cayuga-i-love-you',t:'I Love You',gift:true},
-          {s:'cayuga-i-understand',t:'I Understand',gift:true},
-          {s:'cayuga-lets-eat',t:"Let's Eat",gift:true},
-          {s:'cayuga-we-are-all-warriors',t:'We Are All Warriors',gift:true},
-          {s:'cayuga-what-a-beautiful-day',t:'What a Beautiful Day',gift:true},
-          {s:'cayuga-what-is-your-name',t:'What Is Your Name?',gift:true}
-        ]
-      },
-    ];
-
-    function shuffle(arr) {
-      var a = arr.slice();
-      for (var i = a.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
-      }
-      return a;
-    }
-
-    function card(p) {
-      return '<a href="/prints/' + p.s + '/" class="work-card">'
-        + '<div class="work-card-image">'
-        + '<img src="/prints/' + p.s + '/' + p.s + '-thumb.jpg"'
-        + ' alt="' + p.t + ' \u2014 digital artwork by Tom Myer"'
-        + ' width="480" height="480" loading="lazy">'
-        + '</div>'
-        + '<div class="work-card-body">'
-        + '<h3 class="work-card-title">' + p.t + '</h3>'
-        + '<span class="work-card-link">' + (p.sold ? 'Sold' : p.gift ? 'View &#8594;' : 'Buy print &#8594;') + '</span>'
-        + '</div>'
-        + '</a>';
-    }
-
-    SECTIONS.forEach(function (section) {
-      var grid = document.getElementById('grid-' + section.id);
-      if (!grid) return;
-      var picks = shuffle(section.prints).slice(0, 4);
-      grid.innerHTML = picks.map(card).join('');
-    });
-
-    // Newest and Featured from search.json
+    var SOLD = ['ancestral-faces','three-sachems','uncle'];
     fetch('/search.json')
       .then(function (r) { return r.json(); })
       .then(function (data) {
-        data = data.filter(function (p) { return p.status !== 'inactive'; });
-        var newestGrid = document.getElementById('grid-newest');
-        if (newestGrid) {
-          var newest = data
-            .filter(function (p) { return p.date; })
-            .sort(function (a, b) { return b.date.localeCompare(a.date); })
-            .slice(0, 4);
-          newestGrid.innerHTML = newest.map(function (p) {
-            return card({s: p.slug, t: p.title});
-          }).join('');
-        }
-
-        var featuredGrid = document.getElementById('grid-featured');
-        if (featuredGrid) {
-          var featured = data.filter(function (p) {
-            return p.tags && p.tags.indexOf('featured') !== -1;
-          });
-          var picks = shuffle(featured).slice(0, 4);
-          featuredGrid.innerHTML = picks.map(function (p) {
-            return card({s: p.slug, t: p.title});
-          }).join('');
-        }
+        var active = data.filter(function (p) { return p.status !== 'inactive'; });
+        active.sort(function (a, b) { return a.title.localeCompare(b.title); });
+        var grid = document.getElementById('grid-all');
+        grid.innerHTML = active.map(function (p) {
+          var isSold = SOLD.indexOf(p.slug) !== -1;
+          return '<a href="/prints/' + p.slug + '/" class="work-card">'
+            + '<div class="work-card-image">'
+            + '<img src="/prints/' + p.slug + '/' + p.slug + '-thumb.jpg"'
+            + ' alt="' + p.title + ' — digital artwork by Tom Myer"'
+            + ' width="480" height="480" loading="lazy">'
+            + '</div>'
+            + '<div class="work-card-body">'
+            + '<h3 class="work-card-title">' + p.title + '</h3>'
+            + '<span class="work-card-link">' + (isSold ? 'Sold' : 'Buy print →') + '</span>'
+            + '</div>'
+            + '</a>';
+        }).join('');
       });
   }());
   </script>
