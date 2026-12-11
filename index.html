@@ -75,7 +75,7 @@
             var active = data.filter(function (p) { return p.status !== 'inactive'; });
             var picks = shuffle(active.filter(function (p) {
               return p.tags && (p.tags.indexOf('best-seller') !== -1 || p.tags.indexOf('featured') !== -1);
-            })).slice(0, 4);
+            })).slice(0, 3);
 
             picks.forEach(function (p, i) {
               var card = document.createElement('a');
