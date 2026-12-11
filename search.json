@@ -32,7 +32,7 @@
       "year-2026"
     ],
     "date": "2026-10-30",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "prayer",
@@ -68,7 +68,7 @@
       "year-2026"
     ],
     "date": "2026-11-14",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "toucans-counsel",
@@ -116,7 +116,7 @@
       "year-2026"
     ],
     "date": "2026-09-26",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "tipi-raising",
@@ -161,7 +161,7 @@
       "year-2026"
     ],
     "date": "2026-09-16",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "war-captain",
@@ -482,7 +482,7 @@
       "year-2026"
     ],
     "date": "2026-06-06",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "thunderbird-moon",
@@ -3316,7 +3316,7 @@
       "year-2026"
     ],
     "date": "2026-05-11",
-    "status": "active"
+    "status": "inactive"
   },
   {
     "slug": "to-the-river",
