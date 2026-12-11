@@ -1301,6 +1301,16 @@ p { max-width: 68ch; }
   flex-direction: column;
   gap: 0.5rem;
 }
+.patreon-posts li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+.patreon-posts li::before {
+  content: '🪶';
+  font-size: 0.8em;
+  flex-shrink: 0;
+}
 .patreon-posts a {
   color: var(--gold);
   text-decoration: none;
