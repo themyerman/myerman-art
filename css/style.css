@@ -1243,6 +1243,28 @@ p { max-width: 68ch; }
 .patreon-recent-posts { margin-top: 1.25rem; }
 .patreon-recent-posts h2 { font-size: 1.1rem; margin-bottom: 0.5rem; }
 
+.posts-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.posts-section h2 { margin-bottom: 1rem; }
+
+.posts-see-all {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--gold);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.posts-see-all:hover { text-decoration: underline; }
+
+@media (max-width: 680px) {
+  .posts-columns { grid-template-columns: 1fr; gap: 2rem; }
+}
+
 .patreon-posts {
   list-style: none;
   padding: 0;
