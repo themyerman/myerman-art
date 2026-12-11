@@ -1308,6 +1308,15 @@ p { max-width: 68ch; }
   display: flex;
   align-items: baseline;
   gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.post-date {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-left: auto;
+  white-space: nowrap;
+  padding-left: 0.5rem;
 }
 .patreon-posts li::before {
   content: '🪶';
