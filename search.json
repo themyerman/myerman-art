@@ -1,5 +1,21 @@
 [
   {
+    "slug": "king-snapper",
+    "title": "King Snapper",
+    "tags": [
+      "12×8",
+      "18×12",
+      "24×16",
+      "animal",
+      "petroglyph",
+      "turtle",
+      "wildlife",
+      "year-2026"
+    ],
+    "date": "2026-12-14",
+    "status": "active"
+  },
+  {
     "slug": "headdress",
     "title": "Headdress",
     "tags": [
