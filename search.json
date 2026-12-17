@@ -1,5 +1,22 @@
 [
   {
+    "slug": "magpie",
+    "title": "Magpie",
+    "tags": [
+      "12×9",
+      "18×12",
+      "24×16",
+      "animal",
+      "bird",
+      "featured",
+      "landscape",
+      "wildlife",
+      "year-2026"
+    ],
+    "date": "2026-12-16",
+    "status": "active"
+  },
+  {
     "slug": "king-snapper",
     "title": "King Snapper",
     "tags": [
