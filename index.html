@@ -75,9 +75,15 @@
           .then(function (r) { return r.json(); })
           .then(function (data) {
             var active = data.filter(function (p) { return p.status !== 'inactive'; });
-            var picks = shuffle(active.filter(function (p) {
+            var pool = active.filter(function (p) {
               return p.tags && (p.tags.indexOf('best-seller') !== -1 || p.tags.indexOf('featured') !== -1);
-            })).slice(0, 3);
+            });
+            function isAnimal(p) {
+              return p.tags.indexOf('animal') !== -1 || p.tags.indexOf('wildlife') !== -1;
+            }
+            var animals = shuffle(pool.filter(isAnimal));
+            var others = shuffle(pool.filter(function (p) { return !isAnimal(p); }));
+            var picks = shuffle(animals.slice(0, 2).concat(others.slice(0, 1)));
 
             picks.forEach(function (p, i) {
               var card = document.createElement('a');
