@@ -1,5 +1,38 @@
 [
   {
+    "slug": "toucan",
+    "title": "Toucan",
+    "tags": [
+      "12×9",
+      "18×12",
+      "24×16",
+      "animal",
+      "bird",
+      "featured",
+      "landscape",
+      "wildlife",
+      "year-2026"
+    ],
+    "date": "2026-12-25",
+    "status": "active"
+  },
+  {
+    "slug": "sloth",
+    "title": "Sloth",
+    "tags": [
+      "12×9",
+      "18×12",
+      "24×16",
+      "animal",
+      "featured",
+      "landscape",
+      "wildlife",
+      "year-2026"
+    ],
+    "date": "2026-12-25",
+    "status": "active"
+  },
+  {
     "slug": "magpie",
     "title": "Magpie",
     "tags": [
