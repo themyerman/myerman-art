@@ -67,29 +67,6 @@
     "status": "active"
   },
   {
-    "slug": "tipi-raising",
-    "title": "Tipi Raising",
-    "tags": [
-      "12\u00d716",
-      "18\u00d724",
-      "9\u00d712",
-      "Indigenous",
-      "architecture",
-      "ceremony",
-      "community",
-      "earth",
-      "lodge",
-      "moon",
-      "plains",
-      "rust",
-      "teal",
-      "tipi",
-      "year-2026"
-    ],
-    "date": "2026-10-18",
-    "status": "active"
-  },
-  {
     "slug": "summer-meetup",
     "title": "Summer Meetup",
     "tags": [
@@ -345,30 +322,6 @@
     "status": "active"
   },
   {
-    "slug": "moonlight-fishing",
-    "title": "Moonlight Fishing",
-    "tags": [
-      "12\u00d79",
-      "16\u00d712",
-      "24\u00d718",
-      "ancestor",
-      "best-seller",
-      "birchbark",
-      "canoe",
-      "fishing",
-      "moon",
-      "moonlight",
-      "night",
-      "quiet",
-      "water",
-      "woodland",
-      "year-2026",
-      "Indigenous"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
     "slug": "night-hawk",
     "title": "Night Hawk",
     "tags": [
@@ -432,51 +385,6 @@
     "status": "active"
   },
   {
-    "slug": "red-hand",
-    "title": "Red Hand",
-    "tags": [
-      "12\u00d716",
-      "18\u00d724",
-      "9\u00d712",
-      "featured",
-      "missing",
-      "murdered",
-      "protest",
-      "red",
-      "resistance",
-      "warrior",
-      "year-2025",
-      "Indigenous"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
-    "slug": "ride-hard",
-    "title": "Ride Hard",
-    "tags": [
-      "12\u00d712",
-      "15\u00d715",
-      "18\u00d718",
-      "24\u00d724",
-      "Plains",
-      "best-seller",
-      "blue",
-      "equestrian",
-      "horse",
-      "motion",
-      "plains",
-      "rider",
-      "speed",
-      "warrior",
-      "animal",
-      "year-2024",
-      "Indigenous"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
     "slug": "soaring-thunderbird",
     "title": "Soaring Thunderbird",
     "tags": [
@@ -517,30 +425,6 @@
       "wildlife",
       "animal",
       "year-2026"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
-    "slug": "there-are-two-wolves-inside-you",
-    "title": "There Are Two Wolves Inside You",
-    "tags": [
-      "12\u00d712",
-      "15\u00d715",
-      "18\u00d718",
-      "24\u00d724",
-      "ancestral",
-      "dark",
-      "duality",
-      "philosophy",
-      "story",
-      "teaching",
-      "two",
-      "wolf",
-      "wolves",
-      "animal",
-      "year-2025",
-      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -724,29 +608,6 @@
     "status": "active"
   },
   {
-    "slug": "buffalo-dream",
-    "title": "Buffalo Dream",
-    "tags": [
-      "12\u00d712",
-      "15\u00d715",
-      "18\u00d718",
-      "24\u00d724",
-      "bison",
-      "blue",
-      "buffalo",
-      "ceremony",
-      "dream",
-      "landscape",
-      "spiritual",
-      "vision",
-      "animal",
-      "year-2024",
-      "Indigenous"
-    ],
-    "date": "2024-06-26",
-    "status": "active"
-  },
-  {
     "slug": "canyon-sunrise",
     "title": "Canyon Sunrise",
     "tags": [
@@ -881,27 +742,6 @@
       "year-2026"
     ],
     "date": "2026-05-10",
-    "status": "active"
-  },
-  {
-    "slug": "on-the-move",
-    "title": "On the Move",
-    "tags": [
-      "12\u00d79",
-      "16\u00d712",
-      "24\u00d718",
-      "featured",
-      "land-sky",
-      "landscape",
-      "migration",
-      "motion",
-      "movement",
-      "plains",
-      "rider",
-      "riders",
-      "year-2026"
-    ],
-    "date": "2026-05-11",
     "status": "active"
   },
   {
