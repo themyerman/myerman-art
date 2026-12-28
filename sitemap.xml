@@ -28,16 +28,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/futurism/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-language/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/best-sellers/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
@@ -55,37 +45,12 @@
 
   <!-- Print pages -->
   <url>
-    <loc>https://myerman.art/prints/afternoon-stroll/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/american-horse/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/ancestors-point-the-way/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/ancestral-faces/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/bless-this-lodge/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/blood-crow/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/buffalo-calf-road-woman/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -110,37 +75,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/dawn-eagle/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/dawn-river-valley/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/deer-woman/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/defender/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/determined/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/embera-woman/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/encroachment/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -165,182 +100,12 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/fury/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-always-carry-a-tomahawk/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-crash-landing/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-day-of-reckoning/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-defiant/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-defiant-forever/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-flyby/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-future-so-bright/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-in-command/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-indiginaut/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-insight/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-join-the-fleet/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-keep-them-flying/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-liftoff/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-mesoamerican/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-on-patrol/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-our-land/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-ready-to-go/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-sentinel/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-silicon-tattoos/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-spacewalk/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-the-negotiator/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-trigger-discipline/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-warrior-society/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/futurism-we-are-star-stuff/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/glorious-morning/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/god-gave-us-this-land/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/grief/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/haudenosaunee-turtle-with-wampum-belt/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/cayuga-hello-how-are-you/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/homeland/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-i-am-six-nations/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-i-love-you/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-i-understand/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-lets-eat/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/mmiw/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -356,11 +121,6 @@
   </url>
   <url>
     <loc>https://myerman.art/prints/moonlight-fishing/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/morning-prayers/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -395,11 +155,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/sacred-lodge/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/soaring-heat/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -411,16 +166,6 @@
   </url>
   <url>
     <loc>https://myerman.art/prints/summer-meetup/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/sun-lodge/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/sun-kissed-warrior/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -445,17 +190,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/three-sachems/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/thunderbird/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/thunderbird-lodge/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
@@ -470,11 +205,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/timeless-vigil/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/tipi-raising/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
@@ -485,42 +215,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://myerman.art/prints/tomahawk-crow/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/uncle/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/walk-in-the-woods/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/we-are-all-connected/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-we-are-all-warriors/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://myerman.art/prints/we-gonna-tread/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-what-is-your-name/</loc>
-    <lastmod>2026-12-11</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://myerman.art/prints/cayuga-what-a-beautiful-day/</loc>
     <lastmod>2026-12-11</lastmod>
     <priority>0.8</priority>
   </url>
