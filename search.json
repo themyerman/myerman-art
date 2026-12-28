@@ -1,5 +1,85 @@
 [
   {
+    "slug": "angry-dragon",
+    "title": "Angry Dragon",
+    "tags": [
+      "12\u00d716",
+      "18\u00d724",
+      "9\u00d712",
+      "animal",
+      "dragon",
+      "featured",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "slug": "frog-warrior",
+    "title": "Frog Warrior",
+    "tags": [
+      "12\u00d716",
+      "18\u00d724",
+      "9\u00d712",
+      "animal",
+      "featured",
+      "frog",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "slug": "alpaca-assassin",
+    "title": "Alpaca Assassin",
+    "tags": [
+      "12\u00d716",
+      "18\u00d724",
+      "9\u00d712",
+      "animal",
+      "featured",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "slug": "grumpy-bunny",
+    "title": "Grumpy Bunny",
+    "tags": [
+      "12\u00d712",
+      "15\u00d715",
+      "18\u00d718",
+      "24\u00d724",
+      "animal",
+      "featured",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
+    "slug": "space-chicken",
+    "title": "Space Chicken",
+    "tags": [
+      "12\u00d716",
+      "18\u00d724",
+      "9\u00d712",
+      "animal",
+      "bird",
+      "featured",
+      "space",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
     "slug": "river-of-life",
     "title": "River of Life",
     "tags": [
