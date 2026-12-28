@@ -83,7 +83,7 @@
             }
             var animals = shuffle(pool.filter(isAnimal));
             var others = shuffle(pool.filter(function (p) { return !isAnimal(p); }));
-            var picks = shuffle(animals.slice(0, 2).concat(others.slice(0, 1)));
+            var picks = shuffle(animals.slice(0, 2).concat(others.slice(0, 1), animals.slice(2)).slice(0, 3));
 
             picks.forEach(function (p, i) {
               var card = document.createElement('a');
