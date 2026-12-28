@@ -166,54 +166,6 @@
     "status": "active"
   },
   {
-    "slug": "summer-meetup",
-    "title": "Summer Meetup",
-    "tags": [
-      "12\u00d716",
-      "18\u00d724",
-      "9\u00d712",
-      "Indigenous",
-      "colorful",
-      "community",
-      "featured",
-      "gathering",
-      "land-sky",
-      "landscape",
-      "mountain",
-      "summer",
-      "sunset",
-      "tipi",
-      "wildflowers",
-      "year-2026"
-    ],
-    "date": "2026-06-13",
-    "status": "active"
-  },
-  {
-    "slug": "thunderbird-moon",
-    "title": "Thunderbird Moon",
-    "tags": [
-      "12\u00d79",
-      "16\u00d712",
-      "24\u00d718",
-      "dark",
-      "impressionistic",
-      "landscape",
-      "moon",
-      "nature",
-      "night",
-      "orange",
-      "purple",
-      "sky",
-      "thunderbird",
-      "water",
-      "year-2026",
-      "Indigenous"
-    ],
-    "date": "2026-05-28",
-    "status": "active"
-  },
-  {
     "slug": "soaring-heat",
     "title": "Soaring Heat",
     "tags": [
@@ -572,50 +524,6 @@
       "animal",
       "year-2025",
       "featured"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
-    "slug": "thunderbird",
-    "title": "Thunderbird",
-    "tags": [
-      "12\u00d712",
-      "15\u00d715",
-      "18\u00d718",
-      "24\u00d724",
-      "bird",
-      "dark",
-      "mythic",
-      "power",
-      "red",
-      "soaring",
-      "spirit",
-      "thunderbird",
-      "animal",
-      "year-2024",
-      "Indigenous"
-    ],
-    "date": "2026-04-19",
-    "status": "active"
-  },
-  {
-    "slug": "thunderbird-petroglyph",
-    "title": "Thunderbird Petroglyph",
-    "tags": [
-      "12\u00d712",
-      "15\u00d715",
-      "18\u00d718",
-      "24\u00d724",
-      "ancient",
-      "carving",
-      "marks",
-      "petroglyph",
-      "stone",
-      "symbol",
-      "thunderbird",
-      "year-2024",
-      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
