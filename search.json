@@ -3,9 +3,9 @@
     "slug": "toucan",
     "title": "Toucan",
     "tags": [
-      "12×9",
-      "18×12",
-      "24×16",
+      "12\u00d79",
+      "18\u00d712",
+      "24\u00d716",
       "animal",
       "bird",
       "featured",
@@ -20,9 +20,9 @@
     "slug": "sloth",
     "title": "Sloth",
     "tags": [
-      "12×9",
-      "18×12",
-      "24×16",
+      "12\u00d79",
+      "18\u00d712",
+      "24\u00d716",
       "animal",
       "featured",
       "landscape",
@@ -36,9 +36,9 @@
     "slug": "magpie",
     "title": "Magpie",
     "tags": [
-      "12×9",
-      "18×12",
-      "24×16",
+      "12\u00d79",
+      "18\u00d712",
+      "24\u00d716",
       "animal",
       "bird",
       "featured",
@@ -53,9 +53,9 @@
     "slug": "king-snapper",
     "title": "King Snapper",
     "tags": [
-      "12×9",
-      "18×12",
-      "24×16",
+      "12\u00d79",
+      "18\u00d712",
+      "24\u00d716",
       "animal",
       "featured",
       "petroglyph",
@@ -76,7 +76,7 @@
       "featured",
       "figure",
       "headdress",
-      "indigenous",
+      "Indigenous",
       "portrait",
       "year-2026"
     ],
@@ -92,7 +92,7 @@
       "24\u00d718",
       "figure",
       "horse",
-      "indigenous",
+      "Indigenous",
       "journey",
       "landscape",
       "animal",
@@ -110,7 +110,7 @@
       "9\u00d712",
       "ceremony",
       "figure",
-      "indigenous",
+      "Indigenous",
       "portrait",
       "spiritual",
       "year-2026"
@@ -129,7 +129,7 @@
       "family",
       "featured",
       "figures",
-      "indigenous",
+      "Indigenous",
       "landscape",
       "women",
       "year-2026"
@@ -398,7 +398,8 @@
       "stars",
       "animal",
       "thunderbird",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-07-19",
     "status": "inactive"
@@ -568,7 +569,8 @@
       "sky",
       "thunderbird",
       "water",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-05-28",
     "status": "active"
@@ -634,7 +636,7 @@
       "bison",
       "buffalo",
       "dark",
-      "indigenous",
+      "Indigenous",
       "petroglyphs",
       "plains",
       "power",
@@ -861,7 +863,8 @@
       "unhurried",
       "walk",
       "walking",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -944,7 +947,8 @@
       "sacred",
       "spiritual",
       "tipi",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1043,7 +1047,8 @@
       "story",
       "trickster",
       "wildlife",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1067,7 +1072,8 @@
       "wildlife",
       "animal",
       "year-2025",
-      "portrait"
+      "portrait",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1112,7 +1118,8 @@
       "supernatural",
       "warning",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1137,7 +1144,8 @@
       "resistance",
       "warrior",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1178,7 +1186,8 @@
       "male",
       "portrait",
       "warrior",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1201,7 +1210,8 @@
       "teal",
       "tropical",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1220,7 +1230,8 @@
       "land",
       "political",
       "resistance",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1343,7 +1354,8 @@
       "red",
       "resistance",
       "warrior",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1367,7 +1379,8 @@
       "tradition",
       "warrior",
       "woman",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1388,7 +1401,8 @@
       "space",
       "spacecraft",
       "woman",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1410,7 +1424,8 @@
       "sci-fi",
       "sky",
       "woman",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1432,7 +1447,8 @@
       "sci-fi",
       "warrior",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1453,7 +1469,8 @@
       "sci-fi",
       "warrior",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1474,7 +1491,8 @@
       "space",
       "spacecraft",
       "speed",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1496,7 +1514,8 @@
       "sci-fi",
       "space",
       "sunglasses",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1521,7 +1540,8 @@
       "spacecraft",
       "warrior",
       "woman",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1587,7 +1607,8 @@
       "sovereignty",
       "space",
       "spacecraft",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1608,7 +1629,8 @@
       "memory",
       "sci-fi",
       "woman",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1629,7 +1651,8 @@
       "sci-fi",
       "space",
       "spacecraft",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1654,7 +1677,8 @@
       "sci-fi",
       "technology",
       "temple",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1696,7 +1720,8 @@
       "sentinel",
       "space",
       "watching",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1718,7 +1743,8 @@
       "tattoo",
       "technology",
       "tradition",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1740,7 +1766,8 @@
       "spacewalk",
       "treaty",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1761,7 +1788,8 @@
       "strategy",
       "tomahawk",
       "warrior",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1782,7 +1810,8 @@
       "society",
       "tradition",
       "warrior",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1804,7 +1833,8 @@
       "sky",
       "sunrise",
       "tipi",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1826,7 +1856,8 @@
       "portrait",
       "red",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1913,7 +1944,8 @@
       "sovereignty",
       "horse",
       "animal",
-      "year-2023"
+      "year-2023",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -1961,7 +1993,8 @@
       "red hand",
       "resistance",
       "women",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "inactive"
@@ -1984,7 +2017,8 @@
       "quiet",
       "water",
       "woodland",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2005,7 +2039,8 @@
       "spiritual",
       "sunrise",
       "threshold",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2088,7 +2123,8 @@
       "palomino",
       "plains",
       "wildlife",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2173,7 +2209,8 @@
       "red",
       "resistance",
       "warrior",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2216,7 +2253,8 @@
       "speed",
       "warrior",
       "animal",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2236,7 +2274,8 @@
       "sacred",
       "spiritual",
       "tipi",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2260,7 +2299,8 @@
       "thunderbird",
       "wildlife",
       "animal",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2282,7 +2322,8 @@
       "ready",
       "sun",
       "warrior",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2302,7 +2343,8 @@
       "sacred",
       "smoke hole",
       "sun",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2389,7 +2431,8 @@
       "wolf",
       "wolves",
       "animal",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2498,7 +2541,8 @@
       "spirit",
       "thunderbird",
       "animal",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2517,7 +2561,8 @@
       "rain",
       "sacred",
       "thunderbird",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2537,7 +2582,8 @@
       "stone",
       "symbol",
       "thunderbird",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2556,7 +2602,8 @@
       "weapon",
       "wildlife",
       "animal",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2574,7 +2621,8 @@
       "sold",
       "tradition",
       "uncle",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2666,7 +2714,8 @@
       "animal",
       "landscape",
       "woman",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-04-19",
     "status": "active"
@@ -2892,7 +2941,8 @@
       "wisdom",
       "buffalo",
       "animal",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-04-18",
     "status": "active"
@@ -2914,7 +2964,8 @@
       "spiritual",
       "vision",
       "animal",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-06-26",
     "status": "active"
@@ -3001,7 +3052,8 @@
       "sci-fi",
       "warrior",
       "woman",
-      "year-2025"
+      "year-2025",
+      "Indigenous"
     ],
     "date": "2025-10-08",
     "status": "active"
@@ -3022,7 +3074,8 @@
       "tomorrow",
       "tradition",
       "warrior",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2026-04-22",
     "status": "active"
@@ -3046,7 +3099,8 @@
       "weapon",
       "woman",
       "year-2024",
-      "featured"
+      "featured",
+      "Indigenous"
     ],
     "date": "2026-04-22",
     "status": "active"
@@ -3069,7 +3123,8 @@
       "stars",
       "universe",
       "woman",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-06-26",
     "status": "active"
@@ -3241,7 +3296,8 @@
       "watching",
       "wisdom",
       "year-2025",
-      "portrait"
+      "portrait",
+      "Indigenous"
     ],
     "date": "2025-06-18",
     "status": "active"
@@ -3284,7 +3340,8 @@
       "red",
       "sovereignty",
       "animal",
-      "year-2026"
+      "year-2026",
+      "Indigenous"
     ],
     "date": "2026-05-18",
     "status": "active"
@@ -3415,7 +3472,8 @@
       "identity",
       "language",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-04",
     "status": "active"
@@ -3430,7 +3488,8 @@
       "greeting",
       "language",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-02",
     "status": "active"
@@ -3446,7 +3505,8 @@
       "language",
       "love",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-11",
     "status": "active"
@@ -3462,7 +3522,8 @@
       "listening",
       "presence",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-10",
     "status": "active"
@@ -3478,7 +3539,8 @@
       "food",
       "language",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-12",
     "status": "active"
@@ -3495,7 +3557,8 @@
       "resistance",
       "warrior",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-08",
     "status": "active"
@@ -3513,7 +3576,8 @@
       "language",
       "sky",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-05",
     "status": "active"
@@ -3531,7 +3595,8 @@
       "name",
       "nation",
       "cayuga",
-      "year-2024"
+      "year-2024",
+      "Indigenous"
     ],
     "date": "2024-07-05",
     "status": "active"
