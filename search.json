@@ -1,5 +1,21 @@
 [
   {
+    "slug": "stabby-squid",
+    "title": "Stabby Squid",
+    "tags": [
+      "12\u00d716",
+      "18\u00d724",
+      "9\u00d712",
+      "animal",
+      "featured",
+      "squid",
+      "whimsical",
+      "year-2026"
+    ],
+    "date": "2026-12-28",
+    "status": "active"
+  },
+  {
     "slug": "angry-dragon",
     "title": "Angry Dragon",
     "tags": [
