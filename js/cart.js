@@ -355,23 +355,6 @@
     });
   }
 
-  // ── Pack page: wire up Add to Cart buttons ──────────────────
-  document.querySelectorAll('.btn-add-pack').forEach(function (btn) {
-    var pSku   = btn.dataset.sku;
-    var pTitle = btn.dataset.title;
-    var pImage = btn.dataset.image;
-    if (!pSku || !pTitle) return;
-    if (getCart().find(function (i) { return i.sku === pSku; })) {
-      btn.textContent = 'In your cart \u2713';
-      btn.classList.add('in-cart');
-    }
-    btn.addEventListener('click', function () {
-      addItem(pSku, pTitle, 'cards', { image: pImage, price: 20, href: '/cards/' });
-      btn.textContent = 'In your cart \u2713';
-      btn.classList.add('in-cart');
-      updateBadge();
-    });
-  });
 
   // ── Cart page ───────────────────────────────────────────────
   var cartWrap = document.getElementById('cart-items');
