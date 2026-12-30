@@ -1060,6 +1060,10 @@ p { max-width: 68ch; }
   margin-bottom: 3rem;
 }
 
+.patreon-header--single {
+  grid-template-columns: 1fr;
+}
+
 .patreon-header-image {
   display: flex;
   flex-direction: column;
