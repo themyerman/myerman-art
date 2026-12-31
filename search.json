@@ -1,5 +1,22 @@
 [
   {
+    "slug": "one-size-fits-most",
+    "title": "One Size Fits Most",
+    "tags": [
+      "12\u00d79",
+      "18\u00d712",
+      "24\u00d716",
+      "animal",
+      "bigfoot",
+      "featured",
+      "landscape",
+      "whimsical",
+      "year-2027"
+    ],
+    "date": "2026-12-31",
+    "status": "active"
+  },
+  {
     "slug": "sock-hoard",
     "title": "Sock Hoard",
     "tags": [
