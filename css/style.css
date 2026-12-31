@@ -903,47 +903,21 @@ p { max-width: 68ch; }
   align-items: start;
 }
 
-/* ── Mosaic wall ── 3 cols × 3 rows, fixed height
-   Layout:
-   [ 1: big  ] [ 2: sm ] [ 3: tall ]
-   [ 1: big  ] [ 4: sm ] [ 3: tall ]
-   [ 5: wide        ] [ 6: sm     ]
-*/
-.about-collage {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 5px;
-}
-
-.about-collage img {
+.about-portrait img {
   width: 100%;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-  border-radius: 2px;
+  height: auto;
   display: block;
-  filter: saturate(0.88);
-  transition: filter 0.25s, transform 0.25s;
-}
-
-.about-collage img:hover {
-  filter: saturate(1.15);
-  transform: scale(1.02);
-  position: relative;
-  z-index: 1;
+  border-radius: 4px;
 }
 
 @media (max-width: 860px) {
   .about-intro {
     grid-template-columns: 1fr;
   }
-  .about-collage {
-    height: 320px;
-  }
-}
-
-@media (max-width: 500px) {
-  .about-collage {
-    height: 240px;
+  .about-portrait {
+    width: 100%;
+    max-width: 380px;
+    justify-self: center;
   }
 }
 
