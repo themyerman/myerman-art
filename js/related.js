@@ -1,8 +1,9 @@
 /* Related art on print pages.
-   Pieces that share one of these tags in search.json show up under each other.
-   Add a tag to this list to start a new group. */
+   Shows up to three pieces that share tags with this one, closest match first.
+   Rarer tags (panama, dragon) count for more than common ones (animal).
+   Size, year, featured and best-seller tags are ignored. */
 (function () {
-  var GROUP_TAGS = ['panama'];
+  var IGNORE = /^(\d+×\d+|year-\d+|featured|best-seller)$/;
   var LIMIT = 3;
   var slug = document.body.getAttribute('data-slug');
   var host = document.querySelector('main .container');
@@ -13,18 +14,23 @@
     .then(function (data) {
       var me = data.filter(function (p) { return p.slug === slug; })[0];
       if (!me) return;
-      var groups = GROUP_TAGS.filter(function (t) { return me.tags.indexOf(t) !== -1; });
-      var related = data.filter(function (p) {
-        return p.slug !== slug && p.status !== 'inactive' &&
-               groups.some(function (t) { return p.tags.indexOf(t) !== -1; });
+      var active = data.filter(function (p) { return p.status !== 'inactive'; });
+      var count = {};
+      active.forEach(function (p) {
+        p.tags.forEach(function (t) { count[t] = (count[t] || 0) + 1; });
       });
-      if (!related.length) return;
-
-      // shuffle, so groups bigger than the limit take turns
-      for (var i = related.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var tmp = related[i]; related[i] = related[j]; related[j] = tmp;
+      function score(p) {
+        return p.tags.reduce(function (sum, t) {
+          return me.tags.indexOf(t) !== -1 && !IGNORE.test(t) ? sum + 1 / count[t] : sum;
+        }, 0);
       }
+      var related = active
+        .filter(function (p) { return p.slug !== slug && score(p) > 0; })
+        // random tiebreak, so equal matches take turns
+        .map(function (p) { return { p: p, s: score(p), r: Math.random() }; })
+        .sort(function (a, b) { return b.s - a.s || a.r - b.r; })
+        .map(function (x) { return x.p; });
+      if (!related.length) return;
 
       var section = document.createElement('section');
       section.className = 'related-art';
