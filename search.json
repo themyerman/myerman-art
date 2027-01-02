@@ -9,6 +9,7 @@
       "animal",
       "featured",
       "iguana",
+      "panama",
       "whimsical",
       "year-2027"
     ],
@@ -190,9 +191,10 @@
       "animal",
       "bird",
       "featured",
+      "panama",
+      "whimsical",
       "wildlife",
-      "year-2026",
-      "whimsical"
+      "year-2026"
     ],
     "date": "2026-12-25",
     "status": "active"
@@ -206,6 +208,7 @@
       "24\u00d716",
       "animal",
       "featured",
+      "panama",
       "sloth",
       "whimsical",
       "wildlife",
