@@ -1,10 +1,17 @@
 /* Related art on print pages.
    Shows up to three pieces that share tags with this one, closest match first.
-   Rarer tags (panama, dragon) count for more than common ones (animal).
+   The kind of animal (and panama) counts most; after that, rarer tags
+   count for more than common ones.
    Size, year, featured and best-seller tags are ignored. */
 (function () {
   var IGNORE = /^(\d+×\d+|year-\d+|featured|best-seller)$/;
   var LIMIT = 3;
+  // These outrank everything else: a turtle should show other turtles.
+  var WEIGHT = {
+    panama: 2,
+    turtle: 1, bird: 1, horse: 1, buffalo: 1, bear: 1, dragon: 1, frog: 1,
+    rabbit: 1, chicken: 1, sloth: 1, iguana: 1, squid: 1, bigfoot: 1
+  };
   var slug = document.body.getAttribute('data-slug');
   var host = document.querySelector('main .container');
   if (!slug || !host) return;
@@ -21,7 +28,7 @@
       });
       function score(p) {
         return p.tags.reduce(function (sum, t) {
-          return me.tags.indexOf(t) !== -1 && !IGNORE.test(t) ? sum + 1 / count[t] : sum;
+          return me.tags.indexOf(t) !== -1 && !IGNORE.test(t) ? sum + (WEIGHT[t] || 0) + 1 / (count[t] * count[t]) : sum;
         }, 0);
       }
       var related = active
